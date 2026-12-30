@@ -1,0 +1,132 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "side-l",
+    "side-r",
+    "back"
+   ],
+   "colour": "stone"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "front"
+   ],
+   "file": "block/band-front-guides.svg",
+   "x": 11.7,
+   "y": 43.7,
+   "width": 128.6
+  },
+  {
+   "panels": [
+    "back"
+   ],
+   "file": "block/band-back-guides.svg",
+   "x": 11.8,
+   "y": 43.8,
+   "width": 128.4
+  }
+ ],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "mark",
+   "x": 12.0,
+   "y": 14.831,
+   "width": 60.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 140.0,
+   "y": 22.0,
+   "size_mm": 5.0,
+   "font": "display",
+   "colour": "seal-deep",
+   "lines": [
+    "Gạch Kê Gỗ Bần"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 140.0,
+   "y": 31.0,
+   "size_mm": 2.3,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "228 × 152 × 76 MM"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 76.0,
+   "y": 53.0,
+   "size_mm": 2.9,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Đưa mặt sàn lên cao thêm một nhịp — để vai không phải rướn."
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "side-l",
+   "kind": "text",
+   "x": 38.0,
+   "y": 34.0,
+   "size_mm": 2.3,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "ĐẶT DỌC · NGANG · NẰM"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "side-r",
+   "kind": "text",
+   "x": 38.0,
+   "y": 34.0,
+   "size_mm": 2.3,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "BA CHIỀU CAO KÊ TỰA"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "back",
+   "kind": "text",
+   "x": 12.0,
+   "y": 22.0,
+   "size_mm": 3.1,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Khi tay chưa chạm sàn, gạch gỗ bần đưa mặt đất tới gần hơn."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "back",
+   "kind": "text",
+   "x": 12.0,
+   "y": 53.0,
+   "size_mm": 2.2,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "KHÔNG ÉP CÚI SÂU · KÊ ĐỂ THỞ ÊM"
+   ],
+   "align": "start"
+  }
+ ]
+}

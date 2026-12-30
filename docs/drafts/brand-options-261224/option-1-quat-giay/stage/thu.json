@@ -1,0 +1,55 @@
+{
+ "size": [
+  2400,
+  1800
+ ],
+ "table": "#f7f4ec",
+ "reach": 620,
+ "camera": {
+  "look": [
+   -2,
+   -47,
+   0
+  ],
+  "turn": 0,
+  "tilt": 62,
+  "away": 1250,
+  "lens": 85,
+  "sharp": 16
+ },
+ "items": [
+  {
+   "maker": "stage/thu.py",
+   "part": "sheet",
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "maker": "stage/thu.py",
+   "part": "fan",
+   "at": [
+    16,
+    -196,
+    0
+   ],
+   "open": 9
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -84.4,
+    -118.3,
+    0
+   ],
+   "turn": -37.7,
+   "grip": 1.75,
+   "roll": -25,
+   "pitch": -3,
+   "base": 12.0,
+   "width": 14
+  }
+ ]
+}

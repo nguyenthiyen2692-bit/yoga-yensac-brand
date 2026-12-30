@@ -1,0 +1,39 @@
+:root {
+  --brand-primitive-primary: #1c232b;
+  --brand-primitive-accent: #c8523b;
+  --brand-primitive-accent-aa: #a2341f;
+  --brand-primitive-accent-dark-ui: #e36f58;
+  --brand-primitive-surface-light: #fbf8f2;
+  --brand-primitive-surface-dark: #1c232b;
+  --brand-primitive-ink-on-light: #1c232b;
+  --brand-primitive-ink-on-dark: #fbf8f2;
+  --brand-primitive-muted: #656b70;
+  --brand-primitive-border: #9aa1a8;
+  --brand-font-display: "Be Vietnam Pro", sans-serif;
+  --brand-font-sans: "Be Vietnam Pro", sans-serif;
+  --brand-font-editorial: "Newsreader", Georgia, serif;
+  --brand-font-mono: "IBM Plex Mono", monospace;
+  --brand-radius-sm: 4px;
+  --brand-radius-md: 10px;
+  --brand-radius-lg: 18px;
+  --brand-radius-full: 9999px;
+  --brand-space-0: 0px;
+  --brand-space-1: 4px;
+  --brand-space-2: 8px;
+  --brand-space-3: 12px;
+  --brand-space-4: 16px;
+  --brand-space-6: 24px;
+  --brand-space-8: 32px;
+  --brand-space-12: 48px;
+  --brand-space-16: 64px;
+  --brand-color-primary: var(--brand-primitive-primary);
+  --brand-color-accent: var(--brand-primitive-accent);
+  --brand-color-surface: var(--brand-primitive-surface-light);
+  --brand-color-ink: var(--brand-primitive-ink-on-light);
+  --brand-color-muted: var(--brand-primitive-muted);
+}
+
+[data-theme="dark"] {
+  --brand-color-surface: var(--brand-primitive-surface-dark);
+  --brand-color-ink: var(--brand-primitive-ink-on-dark);
+}

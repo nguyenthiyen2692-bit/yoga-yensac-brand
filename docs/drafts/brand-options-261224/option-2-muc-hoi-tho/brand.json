@@ -1,0 +1,501 @@
+{
+  "format": "design-os-brand/1",
+  "identity": {
+    "name": "Yoga Đúng Biên Độ",
+    "languages": [
+      "vi"
+    ],
+    "category": "Lớp thực hành yoga",
+    "offer": "Lớp live nhỏ 6–10 người, bật camera",
+    "owners": [
+      "Jang",
+      "Yến"
+    ]
+  },
+  "approvals": [],
+  "foundation": {
+    "audience": "Người lớn ngồi nhiều, người hay cứng cổ và mỏi vai, người ngại chấn thương khi tập",
+    "promise": "Tập chậm, giữ hơi thở vừa biên độ hôm nay",
+    "proof": [
+      "Lớp nhỏ 6–10 người, thấy nhau qua camera",
+      "Trước buổi đầu, tự soi thói quen để tập vừa sức"
+    ],
+    "character": [
+      "chậm",
+      "rõ",
+      "an tâm"
+    ],
+    "refuses": [
+      "Hứa chữa bệnh hay hứa kết quả theo ngày",
+      "Ép tư thế uốn dẻo hay so sánh cơ thể",
+      "Chấm điểm, đo độ hay thúc ép hơi thở"
+    ]
+  },
+  "taste": {
+    "heroes": [
+      {
+        "id": "vong-muc-ho",
+        "file": "refs/vong-muc-ho.svg",
+        "why": "Vòng mực hở một hơi và triện son khắc nét sóng hơi thở đặt ngay khoảng mở: không ép khép vòng, giữ dấu nhấn chu sa",
+        "source": "Hướng 02 Mực Hơi Thở"
+      }
+    ],
+    "lane": {
+      "name": "Vòng mực hở, một triện son",
+      "why": "Giấy gạo ấm, vòng mực chàm hở một hơi, chỉ triện son khắc nét sóng hơi thở đặt tại khoảng mở giữ dấu nhấn chu sa"
+    },
+    "vetoes": [
+      "Hoa sen, luân xa",
+      "Người uốn dẻo",
+      "Màu neon phòng gym"
+    ]
+  },
+  "mark": {
+    "kind": "combination",
+    "master": "mark/master.svg",
+    "clear_space": {
+      "share_of_height": 0.25
+    },
+    "min_width_px": 160,
+    "forms": [
+      {
+        "id": "small",
+        "file": "mark/small.svg",
+        "use": "In dưới 150 mm bằng 1 bản mực chàm Yoga Muc: vòng mực hở và triện son giữ nét rõ, chữ hai dòng Be Vietnam Pro lớn để dễ đọc"
+      },
+      {
+        "id": "seal",
+        "file": "mark/seal.svg",
+        "use": "Triện son khắc nét sóng hơi thở đứng riêng trên thẻ, đĩa xoay, khay dấu và ảnh đại diện"
+      }
+    ]
+  },
+  "colours": [
+    {
+      "role": "ink",
+      "name": "Mực chàm Sumi",
+      "srgb": [
+        0.1098,
+        0.1373,
+        0.1686
+      ],
+      "spot": "Yoga Muc",
+      "cmyk": [
+        35,
+        19,
+        0,
+        83
+      ]
+    },
+    {
+      "role": "seal",
+      "name": "Son chu sa",
+      "srgb": [
+        0.7843,
+        0.3216,
+        0.2314
+      ],
+      "spot": "Yoga Son",
+      "cmyk": [
+        0,
+        59,
+        70,
+        22
+      ]
+    },
+    {
+      "role": "seal-deep",
+      "name": "Son đậm",
+      "srgb": [
+        0.6353,
+        0.2039,
+        0.1216
+      ],
+      "spot": "Yoga Son Dam",
+      "cmyk": [
+        0,
+        68,
+        81,
+        36
+      ]
+    },
+    {
+      "role": "stone",
+      "name": "Đá ấm",
+      "srgb": [
+        0.902,
+        0.8745,
+        0.8275
+      ],
+      "cmyk": [
+        9,
+        12,
+        16,
+        0
+      ]
+    },
+    {
+      "role": "clay",
+      "name": "Đất nung nhạt",
+      "srgb": [
+        0.9216,
+        0.8392,
+        0.7961
+      ],
+      "cmyk": [
+        7,
+        17,
+        17,
+        0
+      ]
+    },
+    {
+      "role": "paper",
+      "name": "Giấy gạo ấm",
+      "srgb": [
+        0.9843,
+        0.9725,
+        0.949
+      ],
+      "cmyk": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "front": "ink",
+      "back": "paper",
+      "use": "text"
+    },
+    {
+      "front": "ink",
+      "back": "stone",
+      "use": "text"
+    },
+    {
+      "front": "ink",
+      "back": "clay",
+      "use": "text"
+    },
+    {
+      "front": "paper",
+      "back": "ink",
+      "use": "text"
+    },
+    {
+      "front": "seal-deep",
+      "back": "paper",
+      "use": "text"
+    },
+    {
+      "front": "seal",
+      "back": "paper",
+      "use": "graphic"
+    }
+  ],
+  "type": [
+    {
+      "role": "display",
+      "family": "Newsreader",
+      "file": "fonts/Newsreader-SemiBold.ttf",
+      "licence": "OFL-1.1",
+      "languages": [
+        "vi"
+      ],
+      "outlined_only": true
+    },
+    {
+      "role": "label",
+      "family": "Plex Mono",
+      "file": "fonts/IBMPlexMono-Medium.ttf",
+      "licence": "OFL-1.1",
+      "languages": [
+        "vi"
+      ],
+      "outlined_only": true
+    },
+    {
+      "role": "text",
+      "family": "Be Vietnam Pro",
+      "file": "fonts/BeVietnamPro-Medium.ttf",
+      "licence": "OFL-1.1",
+      "languages": [
+        "vi"
+      ],
+      "outlined_only": true
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "wheel-breath-disc",
+      "object": "Vòng Thở Hôm Nay — Đĩa xoay 140 mm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 14.0,
+      "mark_form": "seal",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 140.0,
+          "height": 140.0
+        },
+        "svg": "wheel/breath-disc-dieline.svg"
+      },
+      "layout": "wheel/breath-disc-layout.json",
+      "artwork": "wheel/breath-disc-artwork.svg"
+    },
+    {
+      "id": "wheel-breath-sleeve",
+      "object": "Vòng Thở Hôm Nay — Áo túi trượt 146 x 106 mm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 52.0,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 313.0,
+          "height": 124.0
+        },
+        "svg": "wheel/breath-sleeve-dieline.svg"
+      },
+      "layout": "wheel/breath-sleeve-layout.json",
+      "artwork": "wheel/breath-sleeve-artwork.svg",
+      "poses": "wheel/sleeve-pose.json"
+    },
+    {
+      "id": "wheel-joint-disc",
+      "object": "Vòng Khớp Hôm Nay — Đĩa xoay 140 mm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 14.0,
+      "mark_form": "seal",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 140.0,
+          "height": 140.0
+        },
+        "svg": "wheel-joint/joint-disc-dieline.svg"
+      },
+      "layout": "wheel-joint/joint-disc-layout.json",
+      "artwork": "wheel-joint/joint-disc-artwork.svg"
+    },
+    {
+      "id": "wheel-joint-sleeve",
+      "object": "Vòng Khớp Hôm Nay — Áo túi trượt 146 x 106 mm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 52.0,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 313.0,
+          "height": 124.0
+        },
+        "svg": "wheel-joint/joint-sleeve-dieline.svg"
+      },
+      "layout": "wheel-joint/joint-sleeve-layout.json",
+      "artwork": "wheel-joint/joint-sleeve-artwork.svg",
+      "poses": "wheel-joint/sleeve-pose.json"
+    },
+    {
+      "id": "stamp-tray",
+      "object": "Hộp Dấu Nhịp Thở — Khay trượt 80 x 68 x 24 mm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 14.0,
+      "mark_form": "seal",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 128.0,
+          "height": 116.0
+        },
+        "svg": "stamp/tray-dieline.svg"
+      },
+      "layout": "stamp/tray-layout.json",
+      "artwork": "stamp/tray-artwork.svg"
+    },
+    {
+      "id": "stamp-sleeve",
+      "object": "Hộp Dấu Nhịp Thở — Áo bọc 82 x 70 mm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 48.0,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 230.0,
+          "height": 70.0
+        },
+        "svg": "stamp/sleeve-dieline.svg"
+      },
+      "layout": "stamp/sleeve-layout.json",
+      "artwork": "stamp/sleeve-artwork.svg",
+      "poses": "stamp/box-pose.json"
+    },
+    {
+      "id": "journal-sheet",
+      "object": "Sổ Dấu Nhịp Thở — Giấy gấp sáu trang 420 x 126 mm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 48.0,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 420.0,
+          "height": 126.0
+        },
+        "svg": "journal/sheet-dieline.svg"
+      },
+      "layout": "journal/sheet-layout.json",
+      "artwork": "journal/sheet-artwork.svg",
+      "poses": "journal/sheet-pose.json"
+    },
+    {
+      "id": "journal-band",
+      "object": "Sổ Dấu Nhịp Thở — Đai ôm sổ 48 mm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 14.0,
+      "mark_form": "seal",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 171.0,
+          "height": 48.0
+        },
+        "svg": "journal/band-dieline.svg"
+      },
+      "layout": "journal/band-layout.json",
+      "artwork": "journal/band-artwork.svg",
+      "poses": "journal/band-pose.json"
+    },
+    {
+      "id": "folio",
+      "object": "Phiếu Tự Soi Thói Quen Cơ Thể 3 Phút (A4 gấp ba cánh)",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 52.0,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 297.0,
+          "height": 210.0
+        },
+        "svg": "folio/folio-dieline.svg"
+      },
+      "layout": "folio/folio-layout.json",
+      "artwork": "folio/folio-artwork.svg",
+      "poses": "folio/folio-pose.json"
+    },
+    {
+      "id": "block-band",
+      "object": "Gạch Kê Gỗ Bần — Đai ôm 471 x 64 mm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 48.0,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 471.0,
+          "height": 64.0
+        },
+        "svg": "block/band-dieline.svg"
+      },
+      "layout": "block/band-layout.json",
+      "artwork": "block/band-artwork.svg",
+      "poses": "block/band-pose.json"
+    },
+    {
+      "id": "screens",
+      "object": "Ảnh đại diện, ảnh bìa, ba bài đăng, khung lớp live",
+      "material": "screen",
+      "mark_width_mm": 60
+    }
+  ],
+  "rules": [
+    {
+      "id": "open-arc-means-comfort",
+      "statement": "Vòng mực luôn chừa khoảng hở mở: dừng ở biên độ dễ chịu hôm nay, không ép khép vòng.",
+      "basis": "proposed",
+      "owner": "Yến"
+    },
+    {
+      "id": "one-vermilion-stamp",
+      "statement": "Giấy và vải dùng mực chàm để tĩnh; chỉ triện son khắc nét sóng hơi thở đặt tại khoảng mở đánh dấu nơi dừng hôm nay.",
+      "basis": "proposed",
+      "owner": "Yến"
+    }
+  ]
+}

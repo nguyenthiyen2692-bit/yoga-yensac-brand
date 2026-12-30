@@ -1,0 +1,94 @@
+{
+ "floods": [],
+ "scenes": [],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 12,
+   "y": 36,
+   "size_mm": 25.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Thư Gấp Thành Quạt"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 249.259,
+   "y": 36,
+   "size_mm": 15,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "1 tờ, 1 dây, 1 kẹp"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 12.5,
+   "y": 65.0,
+   "size_mm": 14,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Hôm nay bạn mở tới đâu cũng được."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 12.5,
+   "y": 83.5,
+   "size_mm": 14,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Tới chỗ còn dễ chịu thì dừng, thở ra."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 12.5,
+   "y": 102.0,
+   "size_mm": 14,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Đọc xong, gấp theo nếp, luồn dây qua lỗ."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 12.5,
+   "y": 120.5,
+   "size_mm": 14,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Thư thành quạt. Dừng ở đâu, kẹp ở đó."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "mark",
+   "x": 316.0,
+   "y": 106.699,
+   "width": 92,
+   "recolour": {
+    "seal": "ink"
+   }
+  }
+ ]
+}

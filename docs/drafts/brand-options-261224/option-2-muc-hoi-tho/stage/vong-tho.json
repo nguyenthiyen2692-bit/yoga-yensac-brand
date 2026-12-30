@@ -1,0 +1,23 @@
+{
+  "size": [1800, 1350],
+  "table": "#f7f4ec",
+  "reach": 650,
+  "sun": -42,
+  "sun_high": 38,
+  "camera": {
+    "look": [0, 0, 68],
+    "turn": 18,
+    "tilt": 22,
+    "away": 600,
+    "lens": 85,
+    "sharp": 16
+  },
+  "items": [
+    {
+      "pack": "wheel/sleeve-pose.json",
+      "at": [0.0, 0.0, 0.0],
+      "turn": 0,
+      "look": {"rough": 0.78, "coat": 0.0, "grain": 0.35}
+    }
+  ]
+}

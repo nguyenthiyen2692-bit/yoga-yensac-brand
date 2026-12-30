@@ -1,0 +1,49 @@
+{
+  "size": [2400, 1500],
+  "table": "#f7f4ec",
+  "reach": 900,
+  "sun": -42,
+  "sun_high": 38,
+  "camera": {
+    "look": [0, -25, 38],
+    "turn": 16,
+    "tilt": 27,
+    "away": 1040,
+    "lens": 85,
+    "sharp": 16
+  },
+  "items": [
+    {
+      "pack": "wheel/sleeve-pose.json",
+      "at": [-86.0, 20.0, 0.0],
+      "turn": 12,
+      "look": {"rough": 0.78, "coat": 0.0, "grain": 0.35}
+    },
+    {
+      "pack": "wheel-joint/sleeve-pose.json",
+      "at": [92.0, 40.0, 0.0],
+      "turn": -14,
+      "look": {"rough": 0.78, "coat": 0.0, "grain": 0.35}
+    },
+    {
+      "pack": "stamp/box-pose.json",
+      "at": [-18.0, -110.0, 0.0],
+      "turn": -10,
+      "look": {"rough": 0.75, "coat": 0.0, "grain": 0.3}
+    },
+    {
+      "maker": "stage/stamp.py",
+      "part": "stamp",
+      "stamp_offset": [0.0, 0.0, 0.0],
+      "at": [54.0, -138.0, 0.0],
+      "turn": 18
+    },
+    {
+      "maker": "stage/stamp.py",
+      "part": "pad",
+      "pad_offset": [0.0, 0.0, 0.0],
+      "at": [-7.1, -157.6, 1.4],
+      "turn": -10
+    }
+  ]
+}

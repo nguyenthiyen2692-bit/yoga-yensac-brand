@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=800, initial-scale=1.0" />
+  <title>Avatar — Yoga Đúng Biên Độ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 800px;
+      height: 800px;
+      overflow: hidden;
+      background: #FFFCF7;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      color: #3D4340;
+    }
+    .canvas {
+      width: 800px;
+      height: 800px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 48% 32%, #FFFFFF 0%, #FFFCF7 58%, #F9F1E6 100%);
+      position: relative;
+    }
+    /* Vòng căn khung tròn an toàn cho Facebook / YouTube */
+    .safe-ring {
+      width: 688px;
+      height: 688px;
+      border-radius: 50%;
+      border: 2.5px solid rgba(125, 166, 142, 0.38);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px;
+      text-align: center;
+    }
+    .mark {
+      width: 240px;
+      height: 240px;
+      margin-bottom: 26px;
+    }
+    .brand-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 56px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: #4B7662;
+      letter-spacing: -0.5px;
+    }
+    .divider {
+      width: 88px;
+      height: 3px;
+      background: #B89578;
+      border-radius: 99px;
+      margin: 20px auto 18px;
+    }
+    .sub-pill {
+      display: inline-block;
+      padding: 10px 26px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #8AB39A 0%, #7DA68E 100%);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(75, 118, 98, 0.22);
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 2.4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="safe-ring">
+      <svg class="mark" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#E8E0D4" stroke-width="1.5" />
+        <path d="M 24 72 A 38 38 0 1 1 96 72" stroke="#7DA68E" stroke-width="4" stroke-linecap="round" />
+        <path d="M 36 74 A 25 25 0 1 1 84 74" stroke="#4B7662" stroke-width="3" stroke-linecap="round" />
+        <line x1="28" y1="86" x2="92" y2="86" stroke="#B89578" stroke-width="2.8" stroke-linecap="round" />
+        <circle cx="60" cy="56" r="6" fill="#B89578" />
+      </svg>
+      <div class="brand-title">Yoga Đúng<br />Biên Độ</div>
+      <div class="divider"></div>
+      <div class="sub-pill">THẢM TẬP AN TÂM</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+{
+ "scene": "stage/family.json",
+ "crop": [
+  0,
+  0.0667,
+  1
+ ],
+ "pattern": {
+  "file": "screen/post-2.svg",
+  "crop": [
+   4,
+   54,
+   104
+  ]
+ },
+ "sample": "Mở tới đâu",
+ "inks": [
+  "ink",
+  "seal",
+  "mist",
+  "mist-pale",
+  "peach",
+  "paper"
+ ],
+ "front": {
+  "scene": "stage/bia.json",
+  "crop": [
+   0,
+   0,
+   1
+  ]
+ },
+ "objects": [
+  {
+   "scene": "stage/family.json",
+   "name": "Cả bộ",
+   "line": "Tám món quanh một ý: mở tới đâu, vừa tới đó."
+  },
+  {
+   "scene": "stage/quat-hom-nay.json",
+   "name": "Quạt Hôm Nay",
+   "line": "Mở quạt tới chỗ còn dễ chịu rồi kẹp lại. Hôm khác mở tới chỗ khác."
+  },
+  {
+   "scene": "stage/quat-tho-cham.json",
+   "name": "Quạt Thở Chậm",
+   "line": "Cùng kiểu quạt, nền hồng. Quạt cho mát, thở chậm lại."
+  },
+  {
+   "scene": "stage/kich-thuoc.json",
+   "name": "Quạt to chừng này",
+   "line": "Ly trà bên cạnh cao 11 cm. Quạt gập lại dài 21 cm, kẹp dài 5 cm."
+  },
+  {
+   "scene": "stage/thu.json",
+   "name": "Thư Gấp Thành Quạt",
+   "line": "Thư chào học viên mới. Đọc xong gấp theo nếp, luồn dây qua lỗ, thư thành quạt."
+  },
+  {
+   "scene": "stage/the-xoe.json",
+   "name": "Thẻ Xòe",
+   "line": "Mười thẻ, một chốt. Chọn vài thẻ cho hôm nay; thẻ nào cũng có nét mực và một câu ngắn."
+  },
+  {
+   "scene": "stage/the-keo.json",
+   "name": "Thẻ Kéo",
+   "line": "Thẻ của tháng. Kéo lên từng dòng, dừng ở đâu kẹp ở đó."
+  },
+  {
+   "scene": "stage/day.json",
+   "name": "Dây Tới Đây",
+   "line": "Dây tập 2,44 m. Đầu tay cầm mực đậm, càng về phía khoen càng thưa. Hôm nay dừng ở đâu, kẹp ở đó."
+  },
+  {
+   "scene": "stage/goi.json",
+   "name": "Gối Ba Tầng",
+   "line": "Ba tấm, một quai. Rút một tấm thì thấp hơn, nét mực cũng ngắn lại. Ngồi vừa là được."
+  },
+  {
+   "scene": "stage/kep.json",
+   "name": "Kẹp Đỏ",
+   "line": "Kẹp gỗ dài 5 cm, món nhỏ nhất. Trong cả bộ, chỉ chiếc kẹp này màu đỏ: hôm nay tới đây."
+  }
+ ],
+ "screens": [
+  "screen/avatar.png",
+  "screen/cover.png",
+  "screen/post-1.png",
+  "screen/post-2.png",
+  "screen/post-3.png"
+ ],
+ "open": [
+  "Chưa món nào được in, may hay ráp. Mọi ảnh là ảnh dựng từ file.",
+  "Câu chữ là bản nháp, chờ người dạy sửa và duyệt.",
+  "Giấy, nan, keo và độ khít của quạt phải theo xưởng làm quạt.",
+  "Dây chịu sức người: phải thử lực kéo, khoen có trượt không, mực có phai không.",
+  "Độ dày nhồi, độ phồng và đường may của gối chưa thử.",
+  "Lực kẹp và khe mở 8,1 mm là số tính trên máy, chưa đo thật. Kẹp nhỏ, cần kiểm an toàn cho nhà có trẻ em."
+ ]
+}

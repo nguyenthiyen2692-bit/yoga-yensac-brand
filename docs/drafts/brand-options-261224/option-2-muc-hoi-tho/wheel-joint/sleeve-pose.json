@@ -1,0 +1,114 @@
+{
+  "poses": [
+    {
+      "name": "Túi áo dựng mặt trước",
+      "turn": 28,
+      "tilt": 26,
+      "glued": [
+        [
+          "wheel-joint-sleeve:glue-side",
+          "wheel-joint-sleeve:back"
+        ],
+        [
+          "wheel-joint-sleeve:glue-bot",
+          "wheel-joint-sleeve:back"
+        ]
+      ],
+      "packs": [
+        {
+          "surface": "wheel-joint-sleeve",
+          "root": "front",
+          "at": [
+            -73.0,
+            0.0,
+            106.0
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "down": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "inside": "paper",
+          "folds": {
+            "wall-l": 90.0,
+            "glue-side": 90.0,
+            "spine": 90.0,
+            "back": 90.0,
+            "wall-bot": 90.0,
+            "glue-bot": 90.0
+          }
+        },
+        {
+          "surface": "wheel-joint-disc",
+          "root": "disc",
+          "at": [
+            -70.0,
+            1.5,
+            140.0
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "down": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "inside": "paper"
+        }
+      ]
+    },
+    {
+      "name": "Xoay nhìn mặt lưng màu dòng",
+      "turn": 152,
+      "tilt": 26,
+      "glued": [
+        [
+          "wheel-joint-sleeve:glue-side",
+          "wheel-joint-sleeve:back"
+        ],
+        [
+          "wheel-joint-sleeve:glue-bot",
+          "wheel-joint-sleeve:back"
+        ]
+      ],
+      "packs": [
+        {
+          "surface": "wheel-joint-sleeve",
+          "root": "front",
+          "at": [
+            -73.0,
+            0.0,
+            106.0
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "down": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "inside": "paper",
+          "folds": {
+            "wall-l": 90.0,
+            "glue-side": 90.0,
+            "spine": 90.0,
+            "back": 90.0,
+            "wall-bot": 90.0,
+            "glue-bot": 90.0
+          }
+        }
+      ]
+    }
+  ]
+}

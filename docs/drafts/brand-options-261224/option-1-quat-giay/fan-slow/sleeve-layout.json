@@ -1,0 +1,100 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "fin-back",
+    "side-b",
+    "back",
+    "side-a",
+    "front",
+    "fin",
+    "base",
+    "base-tuck",
+    "bottom-a",
+    "bottom-b"
+   ],
+   "colour": "peach"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "back"
+   ],
+   "file": "fan-slow/sleeve-bare.svg",
+   "x": 0.0,
+   "y": -3.4,
+   "width": 26.5
+  },
+  {
+   "panels": [
+    "fin"
+   ],
+   "file": "fan-slow/sleeve.svg",
+   "x": 0.007,
+   "y": -3.4,
+   "width": 16.766
+  }
+ ],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 7.2,
+   "y": 12,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Quạt Thở Chậm"
+   ],
+   "align": "start",
+   "turn": 90
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 15.6,
+   "y": 120.823,
+   "size_mm": 9,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "1 quạt",
+    "1 kẹp"
+   ],
+   "align": "start",
+   "leading": 1.02,
+   "turn": 90
+  },
+  {
+   "panel": "back",
+   "kind": "mark",
+   "x": 4.683,
+   "y": 51.0,
+   "width": 74,
+   "recolour": {
+    "seal": "ink"
+   },
+   "turn": 90
+  },
+  {
+   "panel": "back",
+   "kind": "text",
+   "x": 14.5,
+   "y": 164,
+   "size_mm": 2.45,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Lớp online",
+    "Fanpage: facebook.com/yensac10",
+    "Liên hệ qua inbox Fanpage",
+    "để biết thêm thông tin"
+   ],
+   "align": "start",
+   "leading": 1.12,
+   "turn": 90
+  }
+ ]
+}

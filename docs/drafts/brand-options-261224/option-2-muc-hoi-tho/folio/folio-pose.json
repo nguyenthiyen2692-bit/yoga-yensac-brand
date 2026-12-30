@@ -1,0 +1,66 @@
+{
+  "poses": [
+    {
+      "name": "Mở rộng đọc bảy câu",
+      "turn": 22,
+      "tilt": 38,
+      "packs": [
+        {
+          "surface": "folio",
+          "root": "center",
+          "at": [
+            -74.25,
+            105.0,
+            1.5
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "down": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "inside": "stone",
+          "folds": {
+            "left": -34.0,
+            "right": -34.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Khép hai cánh cất gọn",
+      "turn": 28,
+      "tilt": 34,
+      "packs": [
+        {
+          "surface": "folio",
+          "root": "center",
+          "at": [
+            -74.25,
+            105.0,
+            1.5
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "down": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "inside": "stone",
+          "folds": {
+            "left": -174.0,
+            "right": -174.0
+          }
+        }
+      ]
+    }
+  ]
+}

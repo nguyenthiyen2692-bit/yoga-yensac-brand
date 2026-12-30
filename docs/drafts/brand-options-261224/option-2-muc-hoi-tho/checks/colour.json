@@ -1,0 +1,1785 @@
+{
+  "check": "colour",
+  "ok": true,
+  "tool": "0.1.0",
+  "sections_sha256": "af1f636cbbf7fa3f0e97c1602083011233a81842569c4a331bf88874004a054f",
+  "files": [],
+  "result": {
+    "ok": true,
+    "verified": true,
+    "surfaces": [
+      {
+        "surface": "wheel-breath-disc",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      },
+      {
+        "surface": "wheel-breath-sleeve",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      },
+      {
+        "surface": "wheel-joint-disc",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      },
+      {
+        "surface": "wheel-joint-sleeve",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      },
+      {
+        "surface": "stamp-tray",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      },
+      {
+        "surface": "stamp-sleeve",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      },
+      {
+        "surface": "journal-sheet",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      },
+      {
+        "surface": "journal-band",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      },
+      {
+        "surface": "folio",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      },
+      {
+        "surface": "block-band",
+        "material": "uncoated-board",
+        "colours": [
+          {
+            "role": "ink",
+            "name": "Mực chàm Sumi",
+            "srgb": [
+              0.1098,
+              0.1373,
+              0.1686
+            ],
+            "cmyk": [
+              35,
+              19,
+              0,
+              83
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 137,
+            "printed_srgb": [
+              0.3862,
+              0.3963,
+              0.4215
+            ],
+            "difference": 22.43,
+            "spot": "Yoga Muc"
+          },
+          {
+            "role": "seal",
+            "name": "Son chu sa",
+            "srgb": [
+              0.7843,
+              0.3216,
+              0.2314
+            ],
+            "cmyk": [
+              0,
+              59,
+              70,
+              22
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 151,
+            "printed_srgb": [
+              0.7652,
+              0.4953,
+              0.4279
+            ],
+            "difference": 12.21,
+            "spot": "Yoga Son"
+          },
+          {
+            "role": "seal-deep",
+            "name": "Son đậm",
+            "srgb": [
+              0.6353,
+              0.2039,
+              0.1216
+            ],
+            "cmyk": [
+              0,
+              68,
+              81,
+              36
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 185,
+            "printed_srgb": [
+              0.6558,
+              0.4266,
+              0.3853
+            ],
+            "difference": 16.75,
+            "spot": "Yoga Son Dam"
+          },
+          {
+            "role": "stone",
+            "name": "Đá ấm",
+            "srgb": [
+              0.902,
+              0.8745,
+              0.8275
+            ],
+            "cmyk": [
+              9,
+              12,
+              16,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 37,
+            "printed_srgb": [
+              0.9222,
+              0.8836,
+              0.8377
+            ],
+            "difference": 1.58
+          },
+          {
+            "role": "clay",
+            "name": "Đất nung nhạt",
+            "srgb": [
+              0.9216,
+              0.8392,
+              0.7961
+            ],
+            "cmyk": [
+              7,
+              17,
+              17,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 41,
+            "printed_srgb": [
+              0.9342,
+              0.8562,
+              0.8213
+            ],
+            "difference": 1.33
+          },
+          {
+            "role": "paper",
+            "name": "Giấy gạo ấm",
+            "srgb": [
+              0.9843,
+              0.9725,
+              0.949
+            ],
+            "cmyk": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ink_chosen_by": "owner",
+            "total_ink": 0,
+            "printed_srgb": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "difference": 3.34
+          }
+        ],
+        "state": "measured",
+        "profile": "Euroscale Uncoated v2",
+        "condition": "Giấy không tráng phủ, xưởng xác nhận lại",
+        "limits": {
+          "colour_difference": {
+            "id": "colour-difference",
+            "value": 5.0,
+            "basis": "owner-decision",
+            "evidence": [
+              "proof-tolerance-fogra-mediawedge"
+            ]
+          },
+          "total_ink": {
+            "id": "total-ink-uncoated-board-offset",
+            "value": 260.0,
+            "basis": "printer-practice",
+            "evidence": [
+              "tac-quad-packaging-uncoated",
+              "tac-pso-uncoated-v3"
+            ]
+          }
+        }
+      }
+    ],
+    "pairs": [
+      {
+        "pair": "ink on paper",
+        "use": "text",
+        "contrast": 14.95,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      },
+      {
+        "pair": "ink on stone",
+        "use": "text",
+        "contrast": 11.97,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      },
+      {
+        "pair": "ink on clay",
+        "use": "text",
+        "contrast": 11.33,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      },
+      {
+        "pair": "paper on ink",
+        "use": "text",
+        "contrast": 14.95,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      },
+      {
+        "pair": "seal-deep on paper",
+        "use": "text",
+        "contrast": 6.5,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      },
+      {
+        "pair": "seal on paper",
+        "use": "graphic",
+        "contrast": 4.19,
+        "limit": {
+          "id": "contrast-graphic",
+          "value": 3.0,
+          "basis": "standard",
+          "evidence": [
+            "wcag-non-text-contrast"
+          ]
+        }
+      }
+    ],
+    "findings": [],
+    "note": "Measured through the profile with paper white as white. A press proof is still needed."
+  }
+}

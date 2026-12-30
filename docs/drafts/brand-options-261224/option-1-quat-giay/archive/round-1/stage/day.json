@@ -1,0 +1,42 @@
+{
+ "size": [
+  2400,
+  1800
+ ],
+ "table": "#f7f4ec",
+ "reach": 620,
+ "camera": {
+  "look": [
+   6,
+   -6,
+   0
+  ],
+  "turn": 0,
+  "tilt": 60,
+  "away": 1540,
+  "lens": 85,
+  "sharp": 16
+ },
+ "items": [
+  {
+   "maker": "stage/day.py",
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    119.49229588625536,
+    81.29048109721765,
+    0
+   ],
+   "turn": 90,
+   "z": 2.0,
+   "grip": 2.2,
+   "seal_turn": 90
+  }
+ ]
+}

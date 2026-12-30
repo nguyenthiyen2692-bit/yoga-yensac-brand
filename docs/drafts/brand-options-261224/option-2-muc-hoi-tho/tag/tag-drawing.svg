@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="260.0mm" height="120.0mm" viewBox="0 0 260.0 120.0">
+  <rect width="260.0" height="120.0" fill="#fbf8f2"/>
+  <rect x="28" y="34" width="164" height="38" fill="#fbf8f2" stroke="#1c232b" stroke-width="0.6"/>
+  <line x1="40" y1="34" x2="40" y2="72" stroke="#c8523b" stroke-dasharray="2,2"/>
+  <line x1="180" y1="34" x2="180" y2="72" stroke="#c8523b" stroke-dasharray="2,2"/>
+  <g fill="#1c232b" font-family="Be Vietnam Pro, sans-serif" font-size="6.4">
+    <text x="28" y="20" font-size="8.5" font-weight="600" data-text="Bản vẽ kỹ thuật: Nhãn Dệt 82 × 19 mm">Bản vẽ kỹ thuật: Nhãn Dệt 82 × 19 mm</text>
+    <text x="28" y="92" data-text="Nhãn vải dệt cotton thô 82 × 19 mm (gồm hai đầu gập may 6 mm)">Nhãn vải dệt cotton thô 82 × 19 mm (gồm hai đầu gập may 6 mm)</text>
+    <text x="28" y="104" data-text="Dệt hai màu chỉ chàm Yoga Muc &amp; đỏ son Yoga Son trên nền sợi mộc">Dệt hai màu chỉ chàm Yoga Muc &amp; đỏ son Yoga Son trên nền sợi mộc</text>
+  </g>
+</svg>

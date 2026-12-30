@@ -1,0 +1,49 @@
+{
+ "size": [
+  2400,
+  960
+ ],
+ "table": "#f7f4ec",
+ "reach": 520,
+ "camera": {
+  "look": [
+   -22,
+   138,
+   8
+  ],
+  "turn": -14,
+  "tilt": 44,
+  "away": 690,
+  "lens": 85,
+  "sharp": 14
+ },
+ "items": [
+  {
+   "label": "fan-leaf",
+   "maker": "stage/fan.py",
+   "fan": "open",
+   "leaf": "fan-leaf",
+   "opened": 17,
+   "low": 47.900000000000006,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "turn": 0
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -105.34053206055297,
+    139.00853321001415,
+    0
+   ],
+   "turn": 41.099999999999994,
+   "grip": 6.2,
+   "base": 3.3,
+   "pitch": 2,
+   "width": 60
+  }
+ ]
+}

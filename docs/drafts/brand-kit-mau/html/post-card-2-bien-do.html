@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>Thẻ Bài 2 — Khi nào nên tiếp tục, khi nào phải dừng ngay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1350px;
+      overflow: hidden;
+      background: #FAF7F2;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      color: #2E3330;
+    }
+    .card {
+      width: 1080px;
+      height: 1350px;
+      padding: 68px 72px 58px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .eyebrow-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: #E8EFE9;
+      border: 1px solid #C6D5C9;
+      color: #3F5E4D;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+    }
+    .step-mark {
+      font-size: 18px;
+      font-weight: 600;
+      color: #A68A6D;
+      letter-spacing: 1px;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 56px;
+      font-weight: 700;
+      line-height: 1.18;
+      color: #3F5E4D;
+      margin-bottom: 18px;
+    }
+    .lead {
+      font-size: 25px;
+      line-height: 1.48;
+      color: #464E49;
+      margin-bottom: 30px;
+    }
+    .panels {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .panel {
+      border-radius: 22px;
+      padding: 32px 36px;
+    }
+    .panel.go {
+      background: #F1F6F2;
+      border: 2px solid #6B8E78;
+    }
+    .panel.stop {
+      background: #FCF5EC;
+      border: 2px solid #A68A6D;
+    }
+    .panel-tag {
+      display: inline-block;
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      margin-bottom: 14px;
+    }
+    .panel.go .panel-tag {
+      background: #6B8E78;
+      color: #FFFFFF;
+    }
+    .panel.stop .panel-tag {
+      background: #A68A6D;
+      color: #FFFFFF;
+    }
+    .panel h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 33px;
+      font-weight: 700;
+      color: #2E3330;
+      margin-bottom: 16px;
+    }
+    .panel ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .panel li {
+      font-size: 23px;
+      line-height: 1.45;
+      padding-left: 26px;
+      position: relative;
+      color: #2E3330;
+    }
+    .panel.go li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+      color: #3F5E4D;
+    }
+    .panel.stop li::before {
+      content: "✕";
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+      color: #967252;
+    }
+    .note-strip {
+      background: #FFFFFF;
+      border: 1.5px solid #E2DDD2;
+      border-radius: 16px;
+      padding: 20px 26px;
+      font-size: 20.5px;
+      line-height: 1.48;
+      color: #3F5E4D;
+    }
+    .bottom {
+      padding-top: 22px;
+      border-top: 1.5px solid #E2DDD2;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .takeaway {
+      font-size: 22px;
+      font-weight: 600;
+      color: #3F5E4D;
+    }
+    .brand-lock {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-lock-name {
+      font-family: 'Lora', serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: #3F5E4D;
+      text-align: right;
+    }
+    .brand-lock-sub {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.6px;
+      color: #6B8E78;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <div class="eyebrow-row">
+        <span class="pill">AN TOÀN VẬN ĐỘNG</span>
+        <span class="step-mark">YOGA ĐÚNG BIÊN ĐỘ</span>
+      </div>
+      <h1>Người cứng cơ tập sao cho an toàn? Khi nào phải dừng ngay?</h1>
+      <p class="lead">Độ dẻo không phải điều kiện đầu vào. Thước đo thật nằm ở cảm giác khớp và nhịp thở của chị hôm nay.</p>
+    </div>
+
+    <div class="panels">
+      <div class="panel go">
+        <span class="panel-tag">ĐƯỢC PHÉP TIẾP TỤC</span>
+        <h2>Mỏi cơ vừa sức trong biên độ</h2>
+        <ul>
+          <li>Căng ấm nhẹ nhàng ở phần cơ đang làm việc.</li>
+          <li>Hít thở êm đều qua mũi, không nhăn mặt hay nín hơi.</li>
+          <li>Chủ động dùng ghế tựa, gạch tập, dây để giữ lưng thẳng.</li>
+        </ul>
+      </div>
+
+      <div class="panel stop">
+        <span class="panel-tag">DỪNG HOẶC LÙI BIÊN ĐỘ NGAY</span>
+        <h2>Tín hiệu cơ thể báo quá ngưỡng</h2>
+        <ul>
+          <li>Đau nhói sắc tại khớp, cổ, thắt lưng hoặc đầu gối.</li>
+          <li>Tê bì, châm chích lan xuống cánh tay hoặc chân.</li>
+          <li>Chóng mặt, hụt hơi hoặc phải nín thở để rướn sâu.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="note-strip">
+      <strong>Lưu ý cho người loãng xương / thiếu xương:</strong> Tránh động tác cuộn tròn lưng về trước (kể cả làm chậm), ưu tiên gập từ khớp hông giữ trục lưng thẳng dài.
+    </div>
+
+    <div class="bottom">
+      <div class="takeaway">Kỷ Luật Không Cưỡng Cầu · Hôm nay đủ là đủ.</div>
+      <div class="brand-lock">
+        <div>
+          <div class="brand-lock-name">Yoga Đúng Biên Độ</div>
+          <div class="brand-lock-sub">THẢM TẬP AN TÂM</div>
+        </div>
+        <svg width="56" height="56" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="1.5" />
+          <path d="M 24 72 A 38 38 0 1 1 96 72" stroke="#6B8E78" stroke-width="4" stroke-linecap="round" />
+          <path d="M 36 74 A 25 25 0 1 1 84 74" stroke="#3F5E4D" stroke-width="3" stroke-linecap="round" />
+          <line x1="28" y1="86" x2="92" y2="86" stroke="#A68A6D" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="60" cy="56" r="5.5" fill="#A68A6D" />
+        </svg>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

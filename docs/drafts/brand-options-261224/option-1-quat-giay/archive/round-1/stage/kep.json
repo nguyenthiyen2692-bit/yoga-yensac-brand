@@ -1,0 +1,3 @@
+{"size": [2400, 1800], "table": "#f7f4ec", "reach": 420, "camera": {"look": [2, 2, 4], "turn": 0, "tilt": 48, "away": 330, "lens": 85, "sharp": 16},
+ "items": [{"maker": "stage/peg.py", "at": [30, 14, 0], "turn": 8, "z": 7.6, "grip": 1.0, "seal_turn": 0},
+           {"maker": "stage/peg.py", "at": [22, -16, 0], "turn": -14, "z": 7.6, "grip": 1.0, "seal_turn": 0}]}

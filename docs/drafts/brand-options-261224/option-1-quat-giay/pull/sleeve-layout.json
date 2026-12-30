@@ -1,0 +1,102 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "back",
+    "front",
+    "side",
+    "tuck"
+   ],
+   "colour": "mist-pale"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "back",
+    "tuck"
+   ],
+   "file": "pull/sleeve-back.svg",
+   "x": -3.4,
+   "y": -3.4,
+   "width": 185.4
+  },
+  {
+   "panels": [
+    "side"
+   ],
+   "file": "pull/sleeve-side.svg",
+   "x": 0.0,
+   "y": -3.4,
+   "width": 15.4
+  }
+ ],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 13,
+   "y": 54,
+   "size_mm": 34,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Thẻ Kéo"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 13,
+   "y": 79,
+   "size_mm": 16,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "1 thẻ, 1 bao, 1 kẹp"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 13,
+   "y": 107,
+   "size_mm": 7.9,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Kéo lên từng dòng. Dừng ở đâu, kẹp ở đó."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "back",
+   "kind": "mark",
+   "x": 13.0,
+   "y": 61.699,
+   "width": 92,
+   "recolour": {
+    "seal": "ink"
+   }
+  },
+  {
+   "panel": "back",
+   "kind": "text",
+   "x": 13,
+   "y": 26,
+   "size_mm": 2.45,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Lớp online",
+    "Fanpage: facebook.com/yensac10",
+    "Liên hệ qua inbox Fanpage",
+    "để biết thêm thông tin"
+   ],
+   "align": "start",
+   "leading": 1.12
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+  "size": [2400, 1500],
+  "table": "#f7f4ec",
+  "reach": 1400,
+  "sun": -42,
+  "sun_high": 38,
+  "camera": {
+    "look": [0, -34, 30],
+    "turn": 6,
+    "tilt": 45,
+    "away": 2260,
+    "lens": 85,
+    "sharp": 16
+  },
+  "items": [
+    {
+      "pack": "wheel/sleeve-pose.json",
+      "at": [-340.0, 160.0, 0.0],
+      "turn": 10,
+      "look": {"rough": 0.78, "coat": 0.0, "grain": 0.35}
+    },
+    {
+      "pack": "wheel-joint/sleeve-pose.json",
+      "at": [-170.0, 175.0, 0.0],
+      "turn": -8,
+      "look": {"rough": 0.78, "coat": 0.0, "grain": 0.35}
+    },
+    {
+      "pack": "journal/sheet-pose.json",
+      "at": [20.0, 195.0, 0.0],
+      "turn": 4,
+      "look": {"rough": 0.80, "coat": 0.0, "grain": 0.35}
+    },
+    {
+      "pack": "journal/band-pose.json",
+      "at": [210.0, 155.0, 0.0],
+      "turn": -18,
+      "look": {"rough": 0.78, "coat": 0.0, "grain": 0.3}
+    },
+    {
+      "pack": "folio/folio-pose.json",
+      "at": [-18.0, -10.0, 0.0],
+      "turn": 4,
+      "look": {"rough": 0.76, "coat": 0.0, "grain": 0.3}
+    },
+    {
+      "pack": "stamp/box-pose.json",
+      "at": [-280.0, -28.0, 0.0],
+      "turn": 14,
+      "look": {"rough": 0.76, "coat": 0.0, "grain": 0.3}
+    },
+    {
+      "maker": "stage/stamp.py",
+      "part": "stamp",
+      "stamp_offset": [0.0, 0.0, 0.0],
+      "at": [-207.0, -60.0, 0.0],
+      "turn": 24
+    },
+    {
+      "maker": "stage/stamp.py",
+      "part": "pad",
+      "pad_offset": [0.0, 0.0, 0.0],
+      "at": [-250.7, -67.1, 1.4],
+      "turn": 14
+    },
+    {
+      "maker": "stage/block.py",
+      "at": [250.0, -80.0, 0.0],
+      "turn": -14
+    },
+    {
+      "pack": "block/band-pose.json",
+      "at": [250.0, -80.0, 0.0],
+      "turn": -14,
+      "look": {"rough": 0.76, "coat": 0.0, "grain": 0.3}
+    },
+    {
+      "maker": "stage/blanket.py",
+      "part": "both",
+      "strap_at": [225.0, -10.0],
+      "at": [-185.0, -285.0, 0.0],
+      "turn": 6
+    }
+  ]
+}

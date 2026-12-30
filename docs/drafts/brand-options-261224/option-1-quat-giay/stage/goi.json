@@ -1,0 +1,41 @@
+{
+ "size": [
+  2400,
+  1600
+ ],
+ "table": "#f7f4ec",
+ "reach": 1100,
+ "camera": {
+  "look": [
+   306,
+   -92,
+   118
+  ],
+  "turn": -32,
+  "tilt": 27,
+  "away": 2170,
+  "lens": 85,
+  "sharp": 16
+ },
+ "items": [
+  {
+   "maker": "stage/goi.py",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "layers": "CBA"
+  },
+  {
+   "maker": "stage/goi.py",
+   "at": [
+    385,
+    -245,
+    0
+   ],
+   "layers": "CB",
+   "loop": false
+  }
+ ]
+}

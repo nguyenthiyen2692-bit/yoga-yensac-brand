@@ -1,0 +1,42 @@
+{
+  "size": [2400, 1500],
+  "table": "#f7f4ec",
+  "reach": 950,
+  "sun": -42,
+  "sun_high": 38,
+  "camera": {
+    "look": [24, -5, 42],
+    "turn": 16,
+    "tilt": 26,
+    "away": 1340,
+    "lens": 85,
+    "sharp": 16
+  },
+  "items": [
+    {
+      "maker": "stage/teacup.py",
+      "height": 85.0,
+      "bottom_r": 25.0,
+      "top_r": 34.0,
+      "colour": "#ded7ca",
+      "at": [-168.0, -10.0, 0.0]
+    },
+    {
+      "pack": "wheel/sleeve-pose.json",
+      "at": [-28.0, 10.0, 0.0],
+      "turn": 8,
+      "look": {"rough": 0.78, "coat": 0.0, "grain": 0.35}
+    },
+    {
+      "maker": "stage/block.py",
+      "at": [198.0, 5.0, 0.0],
+      "turn": -12
+    },
+    {
+      "pack": "block/band-pose.json",
+      "at": [198.0, 5.0, 0.0],
+      "turn": -12,
+      "look": {"rough": 0.76, "coat": 0.0, "grain": 0.3}
+    }
+  ]
+}

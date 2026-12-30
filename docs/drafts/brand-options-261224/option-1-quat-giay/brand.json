@@ -1,0 +1,461 @@
+{
+  "format": "design-os-brand/1",
+  "identity": {
+    "name": "Yoga Đúng Biên Độ",
+    "languages": [
+      "vi"
+    ],
+    "category": "Lớp thực hành yoga",
+    "offer": "Lớp live nhỏ 6–10 người, bật camera",
+    "owners": [
+      "Jang",
+      "Yến"
+    ]
+  },
+  "approvals": [],
+  "foundation": {
+    "audience": "Người lớn ngồi nhiều, người hay cứng và mỏi cổ, vai, người ngại chấn thương khi tập",
+    "promise": "Tập chậm, trong biên độ của mình hôm nay",
+    "proof": [
+      "Lớp nhỏ 6–10 người, thấy nhau qua camera",
+      "Trước buổi đầu, trả lời vài câu hỏi để tập cho an toàn"
+    ],
+    "character": [
+      "chậm",
+      "rõ",
+      "an tâm"
+    ],
+    "refuses": [
+      "Hứa chữa bệnh hay hứa kết quả theo ngày",
+      "So sánh cơ thể người học",
+      "Khoe tư thế khó"
+    ]
+  },
+  "taste": {
+    "heroes": [
+      {
+        "id": "quat-giay",
+        "file": "refs/quat-giay.svg",
+        "why": "Quạt giấy: chốt quạt là khớp, nan quạt là xương, chỉ mở tới mức vừa hôm nay",
+        "source": "Tự vẽ"
+      }
+    ],
+    "lane": {
+      "name": "Một nét mực, một dấu đỏ",
+      "why": "Mực quét một lần theo chiều mở quạt rồi khô dần; hôm nay dừng ở đâu, kẹp đỏ ở đó"
+    },
+    "vetoes": [
+      "Hoa sen, luân xa",
+      "Người uốn dẻo",
+      "Màu neon phòng gym"
+    ]
+  },
+  "mark": {
+    "kind": "combination",
+    "master": "mark/master.svg",
+    "clear_space": {
+      "share_of_height": 0.2
+    },
+    "min_width_px": 160,
+    "forms": [
+      {
+        "id": "small",
+        "file": "mark/small.svg",
+        "use": "In dưới 150 mm: ít nếp quạt, sợi cọ to, chữ lớn hơn. Trên đồ vật in một màu mực"
+      },
+      {
+        "id": "seal",
+        "file": "mark/seal.svg",
+        "use": "Đứng riêng khi đồ vật đã có nét mực lớn, và ở ảnh đại diện. Trên giấy và vải in bằng màu mực, trên kẹp in màu sáng"
+      }
+    ]
+  },
+  "colours": [
+    {
+      "role": "ink",
+      "name": "Mực",
+      "srgb": [
+        0.1098,
+        0.1373,
+        0.1686
+      ],
+      "spot": "Yoga Muc",
+      "cmyk": [
+        75,
+        60,
+        50,
+        65
+      ]
+    },
+    {
+      "role": "seal",
+      "name": "Đỏ son",
+      "srgb": [
+        0.7843,
+        0.251,
+        0.1686
+      ],
+      "spot": "Yoga Son",
+      "cmyk": [
+        12,
+        88,
+        95,
+        3
+      ]
+    },
+    {
+      "role": "mist",
+      "name": "Hồ thủy",
+      "srgb": [
+        0.7255,
+        0.8118,
+        0.7765
+      ],
+      "cmyk": [
+        28,
+        8,
+        24,
+        0
+      ]
+    },
+    {
+      "role": "paper",
+      "name": "Giấy điệp",
+      "srgb": [
+        0.9843,
+        0.9725,
+        0.949
+      ],
+      "cmyk": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "role": "mist-pale",
+      "name": "Hồ thủy nhạt",
+      "srgb": [
+        0.8118,
+        0.8745,
+        0.8471
+      ],
+      "cmyk": [
+        18,
+        5,
+        13,
+        0
+      ]
+    },
+    {
+      "role": "peach",
+      "name": "Hồng nhạt",
+      "srgb": [
+        0.9451,
+        0.8118,
+        0.7725
+      ],
+      "cmyk": [
+        3,
+        22,
+        20,
+        0
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "front": "ink",
+      "back": "paper",
+      "use": "text"
+    },
+    {
+      "front": "ink",
+      "back": "mist",
+      "use": "text"
+    },
+    {
+      "front": "paper",
+      "back": "ink",
+      "use": "text"
+    },
+    {
+      "front": "seal",
+      "back": "paper",
+      "use": "graphic"
+    },
+    {
+      "front": "ink",
+      "back": "mist-pale",
+      "use": "text"
+    },
+    {
+      "front": "ink",
+      "back": "peach",
+      "use": "text"
+    }
+  ],
+  "type": [
+    {
+      "role": "display",
+      "family": "Crimson Pro Bold",
+      "file": "fonts/CrimsonPro-Bold.ttf",
+      "licence": "OFL-1.1",
+      "languages": [
+        "vi"
+      ],
+      "outlined_only": true
+    },
+    {
+      "role": "text",
+      "family": "Be Vietnam Pro",
+      "file": "fonts/BeVietnamPro-Medium.ttf",
+      "licence": "OFL-1.1",
+      "languages": [
+        "vi"
+      ],
+      "outlined_only": true
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "screens",
+      "object": "Ảnh bìa, bài đăng, khung lớp live",
+      "material": "screen",
+      "mark_width_mm": 60
+    },
+    {
+      "id": "fan-leaf",
+      "object": "Lá quạt giấy 21 cm, Quạt Hôm Nay",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 8,
+      "mark_form": "seal",
+      "press": {
+        "condition": "Giấy không tráng, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 381.49,
+          "height": 172.94
+        },
+        "svg": "fan/leaf-dieline.svg"
+      },
+      "layout": "fan/leaf-layout.json",
+      "artwork": "fan/leaf-artwork.svg"
+    },
+    {
+      "id": "fan-sleeve",
+      "object": "Bao giấy đựng Quạt Hôm Nay",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 74,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 124.0,
+          "height": 252.5
+        },
+        "svg": "fan/sleeve-dieline.svg"
+      },
+      "layout": "fan/sleeve-layout.json",
+      "artwork": "fan/sleeve-artwork.svg",
+      "poses": "fan/sleeve-pose.json"
+    },
+    {
+      "id": "fan-slow-leaf",
+      "object": "Lá quạt giấy 21 cm, Quạt Thở Chậm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 8,
+      "mark_form": "seal",
+      "press": {
+        "condition": "Giấy không tráng, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 381.49,
+          "height": 172.94
+        },
+        "svg": "fan-slow/leaf-dieline.svg"
+      },
+      "layout": "fan-slow/leaf-layout.json",
+      "artwork": "fan-slow/leaf-artwork.svg"
+    },
+    {
+      "id": "fan-slow-sleeve",
+      "object": "Bao giấy đựng Quạt Thở Chậm",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 74,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 124.0,
+          "height": 252.5
+        },
+        "svg": "fan-slow/sleeve-dieline.svg"
+      },
+      "layout": "fan-slow/sleeve-layout.json",
+      "artwork": "fan-slow/sleeve-artwork.svg",
+      "poses": "fan-slow/sleeve-pose.json"
+    },
+    {
+      "id": "letter",
+      "object": "Thư Gấp Thành Quạt, mặt chữ",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 92,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 420,
+          "height": 148.5
+        },
+        "svg": "letter/letter-dieline.svg"
+      },
+      "layout": "letter/letter-layout.json",
+      "artwork": "letter/letter-artwork.svg"
+    },
+    {
+      "id": "letter-back",
+      "object": "Thư Gấp Thành Quạt, mặt nét mực",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 9,
+      "mark_form": "seal",
+      "press": {
+        "condition": "Giấy không tráng, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 420,
+          "height": 148.5
+        },
+        "svg": "letter/letter-back-dieline.svg"
+      },
+      "layout": "letter/letter-back-layout.json",
+      "artwork": "letter/letter-back-artwork.svg"
+    },
+    {
+      "id": "pull-card",
+      "object": "Thẻ Kéo, thẻ của tháng",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 8,
+      "mark_form": "seal",
+      "press": {
+        "condition": "Giấy không tráng, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 174.0,
+          "height": 143.4
+        },
+        "svg": "pull/card-dieline.svg"
+      },
+      "layout": "pull/card-layout.json",
+      "artwork": "pull/card-artwork.svg"
+    },
+    {
+      "id": "pull-sleeve",
+      "object": "Thẻ Kéo, bao",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 92,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 376,
+          "height": 146
+        },
+        "svg": "pull/sleeve-dieline.svg"
+      },
+      "layout": "pull/sleeve-layout.json",
+      "artwork": "pull/sleeve-artwork.svg"
+    },
+    {
+      "id": "cards",
+      "object": "Thẻ Xòe: mười thẻ và bìa",
+      "material": "uncoated-board",
+      "process": "offset",
+      "mark_width_mm": 62,
+      "mark_form": "small",
+      "press": {
+        "condition": "Giấy không tráng, xưởng xác nhận lại",
+        "profile_name": "Euroscale Uncoated v2",
+        "profile_sha256": "990ff8ae33980a5d51846e17afef684946f659e2f834eb1b8eefa63ecb6ce316"
+      },
+      "dieline": {
+        "generator": "design-os-brand",
+        "style": "drawn",
+        "size_mm": {
+          "width": 693.7,
+          "height": 170.0
+        },
+        "svg": "cards/cards-dieline.svg"
+      },
+      "layout": "cards/cards-layout.json",
+      "artwork": "cards/cards-artwork.svg"
+    }
+  ],
+  "rules": [
+    {
+      "id": "opening-means-range",
+      "statement": "Quạt mở rộng hay hẹp theo bài học; chốt quạt đứng yên. Mực đậm ở chỗ bắt đầu rồi khô dần; hôm nay dừng ở đâu, kẹp ở đó",
+      "basis": "proposed",
+      "owner": "Yến"
+    },
+    {
+      "id": "one-red",
+      "statement": "Trên giấy và vải, tên và triện màu mực; chỉ kẹp gỗ màu đỏ. Trên màn hình, chỉ kẹp, triện và dấu nặng của chữ Độ màu đỏ",
+      "basis": "proposed",
+      "owner": "Yến"
+    }
+  ]
+}

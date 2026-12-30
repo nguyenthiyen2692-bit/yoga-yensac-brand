@@ -1,0 +1,313 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "left"
+   ],
+   "colour": "stone"
+  },
+  {
+   "panels": [
+    "right"
+   ],
+   "colour": "clay"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "center"
+   ],
+   "file": "folio/folio-center-guides.svg",
+   "x": 9.78,
+   "y": 43.78,
+   "width": 128.939
+  },
+  {
+   "panels": [
+    "left"
+   ],
+   "file": "folio/folio-left-rule.svg",
+   "x": 8.82,
+   "y": 163.82,
+   "width": 56.61
+  },
+  {
+   "panels": [
+    "right"
+   ],
+   "file": "folio/folio-right-rule.svg",
+   "x": 8.82,
+   "y": 163.82,
+   "width": 56.61
+  }
+ ],
+ "items": [
+  {
+   "panel": "center",
+   "kind": "mark",
+   "x": 10.0,
+   "y": 13.831,
+   "width": 60.0
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 138.5,
+   "y": 17.5,
+   "size_mm": 5.2,
+   "font": "display",
+   "colour": "seal-deep",
+   "lines": [
+    "Phiếu Tự Soi 3 Phút"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 138.5,
+   "y": 24.5,
+   "size_mm": 2.3,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "THÓI QUEN CƠ THỂ TRƯỚC BUỔI TẬP"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 10.0,
+   "y": 38.0,
+   "size_mm": 3.1,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Bảy câu tự nhìn hôm nay — đóng dấu vào ô vừa với mình."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 120.6,
+   "y": 52.0,
+   "size_mm": 2.0,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "Cần chỉnh"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 135.6,
+   "y": 52.0,
+   "size_mm": 2.0,
+   "font": "label",
+   "colour": "seal-deep",
+   "lines": [
+    "Vừa"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 10.0,
+   "y": 65.8,
+   "size_mm": 3.0,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "1. Lưng dưới có chỗ tựa, hai bàn chân đặt vững?"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 10.0,
+   "y": 82.3,
+   "size_mm": 3.0,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "2. Màn hình ở thẳng trước mặt?"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 10.0,
+   "y": 98.8,
+   "size_mm": 3.0,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "3. Bàn phím đủ gần để khuỷu tay ở sát thân?"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 10.0,
+   "y": 115.3,
+   "size_mm": 3.0,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "4. Chuột nằm sát bàn phím, tay không phải với?"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 10.0,
+   "y": 131.8,
+   "size_mm": 3.0,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "5. Cổ tay thẳng hàng với cẳng tay khi gõ?"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 10.0,
+   "y": 148.3,
+   "size_mm": 3.0,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "6. Làm trên laptop: có bàn phím và chuột rời?"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 10.0,
+   "y": 164.8,
+   "size_mm": 3.0,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "7. Trong ngày có lúc đứng lên, đi vài bước?"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "center",
+   "kind": "text",
+   "x": 10.0,
+   "y": 189.0,
+   "size_mm": 2.65,
+   "font": "text",
+   "colour": "seal-deep",
+   "lines": [
+    "Để tự quan sát, không thay tư vấn y tế.",
+    "Khó chịu kéo dài hay tăng dần thì nên đi khám."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "left",
+   "kind": "text",
+   "x": 9.0,
+   "y": 26.0,
+   "size_mm": 5.4,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Trước khi",
+    "mở thảm"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "left",
+   "kind": "text",
+   "x": 9.0,
+   "y": 48.0,
+   "size_mm": 2.95,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Ghi lại một lượt",
+    "bảy thói quen ngồi,",
+    "nhìn và đặt tay.",
+    "Không cần làm đúng hết",
+    "ngay hôm nay."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "left",
+   "kind": "text",
+   "x": 9.0,
+   "y": 174.0,
+   "size_mm": 2.2,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "CHỈ TỰ QUAN SÁT",
+    "KHÔNG CHẤM BÀI"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "right",
+   "kind": "text",
+   "x": 9.0,
+   "y": 26.0,
+   "size_mm": 5.4,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Trong buổi",
+    "6–10 người"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "right",
+   "kind": "text",
+   "x": 9.0,
+   "y": 48.0,
+   "size_mm": 2.95,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Bật camera vừa khung.",
+    "Giữ nhịp thở chậm,",
+    "dừng ngay trước chỗ",
+    "cơ thể bắt đầu gồng."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "right",
+   "kind": "text",
+   "x": 9.0,
+   "y": 174.0,
+   "size_mm": 2.2,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "TẬP CHẬM · RÕ",
+    "VỪA BIÊN ĐỘ HÔM NAY"
+   ],
+   "align": "start"
+  }
+ ]
+}

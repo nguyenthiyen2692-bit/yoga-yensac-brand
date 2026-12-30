@@ -1,0 +1,152 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "wall-l",
+    "spine",
+    "back",
+    "wall-bot"
+   ],
+   "colour": "stone"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "front"
+   ],
+   "file": "wheel/breath-sleeve-front-guides.svg",
+   "x": 11.55,
+   "y": 4.552,
+   "width": 122.898
+  },
+  {
+   "panels": [
+    "back"
+   ],
+   "file": "wheel/breath-sleeve-back-guides.svg",
+   "x": 13.78,
+   "y": 61.78,
+   "width": 118.44
+  }
+ ],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 14.0,
+   "y": 26.0,
+   "size_mm": 2.4,
+   "font": "label",
+   "colour": "seal-deep",
+   "lines": [
+    "DÒNG THỞ · ĐĨA XOAY BIÊN ĐỘ"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 14.0,
+   "y": 38.0,
+   "size_mm": 6.2,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Vòng Thở Hôm Nay"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 14.0,
+   "y": 52.0,
+   "size_mm": 3.1,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Xoay đĩa tới một câu vừa sức hôm nay.",
+    "Chỉ một nhịp thở — không cần xoay hết vòng."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "mark",
+   "x": 16.0,
+   "y": 76.876,
+   "width": 56.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 132.0,
+   "y": 86.0,
+   "size_mm": 2.2,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "MỘT CHỖ DỪNG MỖI BUỔI"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "back",
+   "kind": "text",
+   "x": 14.0,
+   "y": 28.0,
+   "size_mm": 5.2,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Vòng Thở Hôm Nay"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "back",
+   "kind": "text",
+   "x": 14.0,
+   "y": 42.0,
+   "size_mm": 3.0,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Sáu nhịp dừng cho lồng ngực và hơi thở.",
+    "Chọn nơi vai còn mềm, bụng còn êm."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "back",
+   "kind": "text",
+   "x": 14.0,
+   "y": 68.0,
+   "size_mm": 2.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Lớp online",
+    "Fanpage: facebook.com/yensac10"
+   ],
+   "align": "start",
+   "leading": 1.1
+  },
+  {
+   "panel": "back",
+   "kind": "text",
+   "x": 14.0,
+   "y": 74.24,
+   "size_mm": 2.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Liên hệ qua inbox Fanpage",
+    "để biết thêm thông tin"
+   ],
+   "align": "start",
+   "leading": 1.1
+  }
+ ]
+}

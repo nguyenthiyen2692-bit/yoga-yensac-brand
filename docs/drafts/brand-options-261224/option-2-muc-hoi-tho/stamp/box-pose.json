@@ -1,0 +1,89 @@
+{
+  "poses": [
+    {
+      "name": "Hộp lồng khép vừa",
+      "turn": 30,
+      "tilt": 26,
+      "glued": [
+        [
+          "stamp-sleeve:glue",
+          "stamp-sleeve:bot"
+        ],
+        [
+          "stamp-tray:glue-tl",
+          "stamp-tray:left"
+        ],
+        [
+          "stamp-tray:glue-tr",
+          "stamp-tray:right"
+        ],
+        [
+          "stamp-tray:glue-bl",
+          "stamp-tray:left"
+        ],
+        [
+          "stamp-tray:glue-br",
+          "stamp-tray:right"
+        ]
+      ],
+      "packs": [
+        {
+          "surface": "stamp-sleeve",
+          "root": "top",
+          "at": [
+            -41.0,
+            35.0,
+            25.5
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "down": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "inside": "paper",
+          "folds": {
+            "side-l": 90.0,
+            "glue": 90.0,
+            "side-r": 90.0,
+            "bot": 90.0
+          }
+        },
+        {
+          "surface": "stamp-tray",
+          "root": "base",
+          "at": [
+            -40.0,
+            -4.0,
+            0.8
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "down": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "inside": "stone",
+          "folds": {
+            "back": -90.0,
+            "front": -90.0,
+            "left": -90.0,
+            "right": -90.0,
+            "glue-tl": -90.0,
+            "glue-tr": -90.0,
+            "glue-bl": -90.0,
+            "glue-br": -90.0
+          }
+        }
+      ]
+    }
+  ]
+}

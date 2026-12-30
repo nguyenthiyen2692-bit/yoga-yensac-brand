@@ -1,0 +1,43 @@
+{
+  "poses": [
+    {
+      "name": "Đai giấy ôm gạch kê gỗ bần",
+      "turn": 28,
+      "tilt": 26,
+      "glued": [
+        [
+          "block-band:glue",
+          "block-band:back"
+        ]
+      ],
+      "packs": [
+        {
+          "surface": "block-band",
+          "root": "front",
+          "at": [
+            -32.0,
+            -76.0,
+            75.5
+          ],
+          "across": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "down": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "inside": "paper",
+          "folds": {
+            "side-l": 90.0,
+            "glue": 90.0,
+            "side-r": 90.0,
+            "back": 90.0
+          }
+        }
+      ]
+    }
+  ]
+}

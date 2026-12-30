@@ -1,0 +1,38 @@
+{
+  "poses": [
+    {
+      "name": "Dựng chữ chi xem bốn trang",
+      "turn": 24,
+      "tilt": 26,
+      "packs": [
+        {
+          "surface": "journal-sheet",
+          "root": "p1",
+          "at": [
+            -140.0,
+            10.0,
+            126.0
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "down": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "inside": "stone",
+          "folds": {
+            "p2": 58.0,
+            "p3": -116.0,
+            "p4": 116.0,
+            "p5": -116.0,
+            "p6": 116.0
+          }
+        }
+      ]
+    }
+  ]
+}

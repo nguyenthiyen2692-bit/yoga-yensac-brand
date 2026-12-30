@@ -1,0 +1,252 @@
+{
+  "$description": "Yoga Đúng Biên Độ",
+  "colour": {
+    "ink": {
+      "$type": "color",
+      "$description": "Mực",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1098,
+          0.1373,
+          0.1686
+        ],
+        "alpha": 1,
+        "hex": "#1c232b"
+      },
+      "$extensions": {
+        "io.github.jangtrinh.design-os-brand": {
+          "cmyk": [
+            75,
+            60,
+            50,
+            65
+          ],
+          "spot": "Yoga Muc"
+        }
+      }
+    },
+    "seal": {
+      "$type": "color",
+      "$description": "Đỏ son",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7843,
+          0.251,
+          0.1686
+        ],
+        "alpha": 1,
+        "hex": "#c8402b"
+      },
+      "$extensions": {
+        "io.github.jangtrinh.design-os-brand": {
+          "cmyk": [
+            12,
+            88,
+            95,
+            3
+          ],
+          "spot": "Yoga Son"
+        }
+      }
+    },
+    "mist": {
+      "$type": "color",
+      "$description": "Hồ thủy",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7255,
+          0.8118,
+          0.7765
+        ],
+        "alpha": 1,
+        "hex": "#b9cfc6"
+      },
+      "$extensions": {
+        "io.github.jangtrinh.design-os-brand": {
+          "cmyk": [
+            28,
+            8,
+            24,
+            0
+          ]
+        }
+      }
+    },
+    "paper": {
+      "$type": "color",
+      "$description": "Giấy điệp",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9843,
+          0.9725,
+          0.949
+        ],
+        "alpha": 1,
+        "hex": "#fbf8f2"
+      },
+      "$extensions": {
+        "io.github.jangtrinh.design-os-brand": {
+          "cmyk": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "mist-pale": {
+      "$type": "color",
+      "$description": "Hồ thủy nhạt",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8118,
+          0.8745,
+          0.8471
+        ],
+        "alpha": 1,
+        "hex": "#cfdfd8"
+      },
+      "$extensions": {
+        "io.github.jangtrinh.design-os-brand": {
+          "cmyk": [
+            18,
+            5,
+            13,
+            0
+          ]
+        }
+      }
+    },
+    "peach": {
+      "$type": "color",
+      "$description": "Hồng nhạt",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9451,
+          0.8118,
+          0.7725
+        ],
+        "alpha": 1,
+        "hex": "#f1cfc5"
+      },
+      "$extensions": {
+        "io.github.jangtrinh.design-os-brand": {
+          "cmyk": [
+            3,
+            22,
+            20,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "pair": {
+    "ink-on-paper": {
+      "$description": "For text",
+      "front": {
+        "$type": "color",
+        "$value": "{colour.ink}"
+      },
+      "back": {
+        "$type": "color",
+        "$value": "{colour.paper}"
+      }
+    },
+    "ink-on-mist": {
+      "$description": "For text",
+      "front": {
+        "$type": "color",
+        "$value": "{colour.ink}"
+      },
+      "back": {
+        "$type": "color",
+        "$value": "{colour.mist}"
+      }
+    },
+    "paper-on-ink": {
+      "$description": "For text",
+      "front": {
+        "$type": "color",
+        "$value": "{colour.paper}"
+      },
+      "back": {
+        "$type": "color",
+        "$value": "{colour.ink}"
+      }
+    },
+    "seal-on-paper": {
+      "$description": "For graphic",
+      "front": {
+        "$type": "color",
+        "$value": "{colour.seal}"
+      },
+      "back": {
+        "$type": "color",
+        "$value": "{colour.paper}"
+      }
+    },
+    "ink-on-mist-pale": {
+      "$description": "For text",
+      "front": {
+        "$type": "color",
+        "$value": "{colour.ink}"
+      },
+      "back": {
+        "$type": "color",
+        "$value": "{colour.mist-pale}"
+      }
+    },
+    "ink-on-peach": {
+      "$description": "For text",
+      "front": {
+        "$type": "color",
+        "$value": "{colour.ink}"
+      },
+      "back": {
+        "$type": "color",
+        "$value": "{colour.peach}"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "display": {
+        "$type": "fontFamily",
+        "$value": "Crimson Pro Bold"
+      },
+      "text": {
+        "$type": "fontFamily",
+        "$value": "Be Vietnam Pro"
+      }
+    },
+    "line-height": {
+      "display": {
+        "$type": "number",
+        "$value": 1.15,
+        "$description": "The least that keeps the tallest and lowest letters of two lines apart"
+      },
+      "text": {
+        "$type": "number",
+        "$value": 1.45,
+        "$description": "The least that keeps the tallest and lowest letters of two lines apart"
+      }
+    }
+  },
+  "mark": {
+    "min-width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 160,
+        "unit": "px"
+      }
+    }
+  }
+}

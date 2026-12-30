@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1640, initial-scale=1.0" />
+  <title>Ảnh bìa Facebook — Yoga Đúng Biên Độ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1640px;
+      height: 624px;
+      overflow: hidden;
+      background: #FFFCF7;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      color: #3D4340;
+    }
+    .cover {
+      width: 1640px;
+      height: 624px;
+      position: relative;
+      background: linear-gradient(118deg, #FFFCF7 0%, #FFF7EE 38%, #F6FAF7 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 64px 104px;
+    }
+    /* Mảng màu xanh xô thơm dịu bên phải */
+    .accent-panel {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 470px;
+      height: 624px;
+      background: linear-gradient(165deg, #F8FCF9 0%, #EFF7F1 55%, #E8F2EC 100%);
+      border-left: 1.5px solid #DCE8DF;
+      z-index: 0;
+    }
+    .cover::before {
+      content: "";
+      position: absolute;
+      left: -80px;
+      top: -120px;
+      width: 520px;
+      height: 380px;
+      background: radial-gradient(ellipse at 40% 45%, rgba(255, 252, 247, 0.95) 0%, rgba(255, 243, 228, 0.55) 45%, transparent 72%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    /* Safe zone căn phải nhẹ để tránh avatar góc trái dưới trên Facebook */
+    .content {
+      position: relative;
+      z-index: 1;
+      max-width: 940px;
+      padding-left: 140px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 2.2px;
+      color: #7DA68E;
+      margin-bottom: 18px;
+    }
+    .eyebrow-bar {
+      width: 34px;
+      height: 2.5px;
+      background: #B89578;
+      border-radius: 99px;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 74px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #4B7662;
+      margin-bottom: 18px;
+      letter-spacing: -0.6px;
+    }
+    .tagline {
+      font-size: 31px;
+      font-weight: 500;
+      color: #3D4340;
+      margin-bottom: 38px;
+      line-height: 1.35;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .pill {
+      padding: 13px 22px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1.5px solid #DCE8DF;
+      font-size: 19px;
+      font-weight: 600;
+      color: #4B7662;
+      box-shadow: 0 6px 22px rgba(75, 118, 98, 0.06);
+    }
+    .right-card {
+      position: relative;
+      z-index: 1;
+      width: 356px;
+      background: #FFFFFF;
+      border: 1.5px solid #E8E0D4;
+      box-shadow: 0 10px 28px rgba(61, 67, 64, 0.06);
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+      margin-right: 4px;
+    }
+    .right-card svg {
+      width: 112px;
+      height: 112px;
+      margin-bottom: 16px;
+    }
+    .right-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #4B7662;
+      margin-bottom: 10px;
+    }
+    .right-desc {
+      font-size: 18px;
+      line-height: 1.5;
+      color: #525C56;
+    }
+  </style>
+</head>
+<body>
+  <div class="cover">
+    <div class="accent-panel"></div>
+    <div class="content">
+      <div class="eyebrow">
+        <span class="eyebrow-bar"></span>
+        <span>THẢM TẬP AN TÂM · YÊNSẮC</span>
+      </div>
+      <h1>Yoga Đúng Biên Độ</h1>
+      <p class="tagline">Tập đúng biên độ. Rời thảm nhẹ nhõm.</p>
+      <div class="pills">
+        <div class="pill">Lớp live nhỏ 6–10 người bật camera</div>
+        <div class="pill">Sàng lọc an toàn trước buổi đầu</div>
+        <div class="pill">Chỉnh Từ Đời Thường</div>
+      </div>
+    </div>
+    <div class="right-card">
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="60" cy="60" r="56" fill="#FFFCF7" stroke="#E8E0D4" stroke-width="1.5" />
+        <path d="M 24 72 A 38 38 0 1 1 96 72" stroke="#7DA68E" stroke-width="3.6" stroke-linecap="round" />
+        <path d="M 36 74 A 25 25 0 1 1 84 74" stroke="#4B7662" stroke-width="2.8" stroke-linecap="round" />
+        <line x1="28" y1="86" x2="92" y2="86" stroke="#B89578" stroke-width="2.4" stroke-linecap="round" />
+        <circle cx="60" cy="56" r="5.5" fill="#B89578" />
+      </svg>
+      <div class="right-title">Kỷ Luật<br />Không Cưỡng Cầu</div>
+      <div class="right-desc">Ưu tiên an toàn khớp và hơi thở dịu nhẹ cho người cứng cơ, mỏi cổ vai gáy.</div>
+    </div>
+  </div>
+</body>
+</html>

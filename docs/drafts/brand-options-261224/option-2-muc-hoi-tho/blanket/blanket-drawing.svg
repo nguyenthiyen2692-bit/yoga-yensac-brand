@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360.0mm" height="210.0mm" viewBox="0 0 360.0 210.0">
+  <rect width="360.0" height="210.0" fill="#fbf8f2"/>
+  <g stroke="#1c232b" stroke-width="0.6" fill="none">
+    <rect x="28" y="38" width="170" height="106" rx="4" fill="#e6dfd3"/>
+    <rect x="36" y="46" width="154" height="90" stroke-dasharray="2,2"/>
+    <rect x="218" y="64" width="114" height="24" rx="2" fill="#ebd6cb"/>
+    <rect x="320" y="66" width="8" height="20" rx="2" fill="#1c232b"/>
+  </g>
+  <g fill="#1c232b" font-family="Be Vietnam Pro, sans-serif" font-size="6.4">
+    <text x="28" y="22" font-size="8.5" font-weight="600" data-text="Bản vẽ kỹ thuật: Khăn Gấp Nệm &amp; Dây Cotton">Bản vẽ kỹ thuật: Khăn Gấp Nệm &amp; Dây Cotton</text>
+    <text x="28" y="168" data-text="Khăn Gấp Nệm — 180 × 125 cm, vải lanh thô màu đá ấm, gập nâng hông hoặc lót gối êm">Khăn Gấp Nệm — 180 × 125 cm, vải lanh thô màu đá ấm, gập nâng hông hoặc lót gối êm</text>
+    <text x="28" y="180" data-text="Dây Vừa Hôm Nay — 2,44 m, cotton dệt rộng 38 mm kèm hai khoen D thép mờ">Dây Vừa Hôm Nay — 2,44 m, cotton dệt rộng 38 mm kèm hai khoen D thép mờ</text>
+    <text x="28" y="192" data-text="Chỉ may viền gấp đôi quanh mép khăn; không tẩy trắng hóa chất">Chỉ may viền gấp đôi quanh mép khăn; không tẩy trắng hóa chất</text>
+  </g>
+</svg>

@@ -1,0 +1,242 @@
+{
+ "size": [
+  2400,
+  1500
+ ],
+ "table": "#f7f4ec",
+ "reach": 1500,
+ "camera": {
+  "look": [
+   -40,
+   -14,
+   0
+  ],
+  "turn": 0,
+  "tilt": 58,
+  "away": 3624,
+  "lens": 85,
+  "sharp": 16
+ },
+ "items": [
+  {
+   "label": "fan-leaf",
+   "maker": "stage/fan.py",
+   "fan": "open",
+   "leaf": "fan-leaf",
+   "opened": 17,
+   "low": 47.900000000000006,
+   "at": [
+    -350,
+    180,
+    0
+   ],
+   "turn": 0
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -455.34,
+    319.01,
+    0
+   ],
+   "turn": 41.099999999999994,
+   "z": 5.1,
+   "grip": 3.6
+  },
+  {
+   "pack": "fan/sleeve-pose.json",
+   "at": [
+    -454,
+    118,
+    0
+   ],
+   "turn": 90,
+   "look": {
+    "rough": 0.72,
+    "coat": 0,
+    "grain": 0.3
+   }
+  },
+  {
+   "maker": "stage/fan.py",
+   "fan": "shut",
+   "colour": "mist",
+   "rest": 0.9,
+   "at": [
+    -445,
+    118,
+    0
+   ],
+   "turn": 270
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -442,
+    137.8,
+    0
+   ],
+   "turn": 0,
+   "z": 22.5,
+   "grip": 1.0
+  },
+  {
+   "label": "fan-slow-leaf",
+   "maker": "stage/fan.py",
+   "fan": "open",
+   "leaf": "fan-slow-leaf",
+   "opened": 20,
+   "low": 41.0,
+   "at": [
+    60,
+    180,
+    0
+   ],
+   "turn": 0
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -61.28,
+    305.35,
+    0
+   ],
+   "turn": 48.0,
+   "z": 5.1,
+   "grip": 3.6
+  },
+  {
+   "pack": "fan-slow/sleeve-pose.json",
+   "at": [
+    -44,
+    118,
+    0
+   ],
+   "turn": 90,
+   "look": {
+    "rough": 0.72,
+    "coat": 0,
+    "grain": 0.3
+   }
+  },
+  {
+   "maker": "stage/fan.py",
+   "fan": "shut",
+   "colour": "peach",
+   "rest": 0.9,
+   "at": [
+    -35,
+    118,
+    0
+   ],
+   "turn": 270
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -32,
+    137.8,
+    0
+   ],
+   "turn": 0,
+   "z": 22.5,
+   "grip": 1.0
+  },
+  {
+   "maker": "stage/goi.py",
+   "at": [
+    320,
+    120,
+    0
+   ]
+  },
+  {
+   "maker": "stage/thu.py",
+   "part": "sheet",
+   "at": [
+    -335,
+    -90,
+    0
+   ]
+  },
+  {
+   "maker": "stage/thu.py",
+   "part": "fan",
+   "at": [
+    -277,
+    -252.5,
+    0
+   ]
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -373.37,
+    -188.61,
+    0
+   ],
+   "turn": 62.412545549089685,
+   "z": 8.2,
+   "grip": 2.0
+  },
+  {
+   "maker": "stage/day.py",
+   "at": [
+    80,
+    -142,
+    0
+   ]
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    199.49,
+    -60.71,
+    0
+   ],
+   "turn": 90,
+   "z": 2.0,
+   "grip": 2.2,
+   "seal_turn": 90
+  },
+  {
+   "maker": "stage/the_xoe.py",
+   "at": [
+    -690,
+    70,
+    0
+   ]
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -732.09,
+    134.23,
+    0
+   ],
+   "turn": 25,
+   "z": 2.6,
+   "grip": 4.6
+  },
+  {
+   "maker": "stage/the_keo.py",
+   "at": [
+    -655,
+    -235,
+    0
+   ]
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -577.5,
+    -227.5,
+    0
+   ],
+   "turn": 180,
+   "z": 1.6,
+   "grip": 1.6,
+   "seal_turn": 180
+  }
+ ]
+}

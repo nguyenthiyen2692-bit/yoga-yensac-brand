@@ -1,0 +1,108 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "side-l",
+    "side-r",
+    "bot"
+   ],
+   "colour": "stone"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "top"
+   ],
+   "file": "stamp/sleeve-top-guides.svg",
+   "x": 9.7,
+   "y": 43.7,
+   "width": 62.6
+  },
+  {
+   "panels": [
+    "bot"
+   ],
+   "file": "stamp/sleeve-bot-guides.svg",
+   "x": 9.8,
+   "y": 43.8,
+   "width": 62.4
+  }
+ ],
+ "items": [
+  {
+   "panel": "top",
+   "kind": "mark",
+   "x": 15.0,
+   "y": 11.92,
+   "width": 52.0
+  },
+  {
+   "panel": "top",
+   "kind": "text",
+   "x": 10.0,
+   "y": 36.0,
+   "size_mm": 4.8,
+   "font": "display",
+   "colour": "seal-deep",
+   "lines": [
+    "Hộp Dấu Nhịp Thở"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "top",
+   "kind": "text",
+   "x": 10.0,
+   "y": 56.0,
+   "size_mm": 2.3,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "ĐÓNG DẤU NƠI DỪNG HÔM NAY"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "side-r",
+   "kind": "text",
+   "x": 12.75,
+   "y": 36.0,
+   "size_mm": 2.4,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "TRƯỢT MỞ"
+   ],
+   "align": "middle",
+   "turn": 90.0
+  },
+  {
+   "panel": "bot",
+   "kind": "text",
+   "x": 10.0,
+   "y": 26.0,
+   "size_mm": 2.9,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Một dấu son và một hộp mực.",
+    "Đóng lên phiếu soi hoặc sổ gập."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "bot",
+   "kind": "text",
+   "x": 10.0,
+   "y": 55.0,
+   "size_mm": 2.1,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "82 × 70 × 25,5 MM"
+   ],
+   "align": "start"
+  }
+ ]
+}

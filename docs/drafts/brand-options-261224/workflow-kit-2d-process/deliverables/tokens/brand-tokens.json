@@ -1,0 +1,348 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "Two-tier W3C DTCG brand tokens for Yoga Đúng Biên Độ",
+  "primitive": {
+    "color": {
+      "primary": {
+        "$value": "#1c232b",
+        "$type": "color"
+      },
+      "accent": {
+        "$value": "#c8523b",
+        "$type": "color"
+      },
+      "accent-aa": {
+        "$value": "#a2341f",
+        "$type": "color"
+      },
+      "accent-dark-ui": {
+        "$value": "#e36f58",
+        "$type": "color"
+      },
+      "surface-light": {
+        "$value": "#fbf8f2",
+        "$type": "color"
+      },
+      "surface-dark": {
+        "$value": "#1c232b",
+        "$type": "color"
+      },
+      "ink-on-light": {
+        "$value": "#1c232b",
+        "$type": "color"
+      },
+      "ink-on-dark": {
+        "$value": "#fbf8f2",
+        "$type": "color"
+      },
+      "muted": {
+        "$value": "#656b70",
+        "$type": "color"
+      },
+      "border": {
+        "$value": "#9aa1a8",
+        "$type": "color"
+      }
+    },
+    "spacing": {
+      "0": {
+        "$value": "0px",
+        "$type": "dimension"
+      },
+      "1": {
+        "$value": "4px",
+        "$type": "dimension"
+      },
+      "2": {
+        "$value": "8px",
+        "$type": "dimension"
+      },
+      "3": {
+        "$value": "12px",
+        "$type": "dimension"
+      },
+      "4": {
+        "$value": "16px",
+        "$type": "dimension"
+      },
+      "6": {
+        "$value": "24px",
+        "$type": "dimension"
+      },
+      "8": {
+        "$value": "32px",
+        "$type": "dimension"
+      },
+      "12": {
+        "$value": "48px",
+        "$type": "dimension"
+      },
+      "16": {
+        "$value": "64px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "sm": {
+        "$value": "4px",
+        "$type": "dimension"
+      },
+      "md": {
+        "$value": "10px",
+        "$type": "dimension"
+      },
+      "lg": {
+        "$value": "18px",
+        "$type": "dimension"
+      },
+      "full": {
+        "$value": "9999px",
+        "$type": "dimension"
+      }
+    },
+    "fontFamily": {
+      "display": {
+        "$value": "\"Be Vietnam Pro\", sans-serif",
+        "$type": "fontFamily"
+      },
+      "sans": {
+        "$value": "\"Be Vietnam Pro\", sans-serif",
+        "$type": "fontFamily"
+      },
+      "editorial": {
+        "$value": "\"Newsreader\", Georgia, serif",
+        "$type": "fontFamily"
+      },
+      "mono": {
+        "$value": "\"IBM Plex Mono\", monospace",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "brand-primary": {
+        "$value": "{primitive.color.primary}",
+        "$type": "color"
+      },
+      "brand-accent": {
+        "$value": "{primitive.color.accent}",
+        "$type": "color"
+      },
+      "surface-light": {
+        "$value": "{primitive.color.surface-light}",
+        "$type": "color"
+      },
+      "surface-dark": {
+        "$value": "{primitive.color.surface-dark}",
+        "$type": "color"
+      },
+      "ink-on-light": {
+        "$value": "{primitive.color.ink-on-light}",
+        "$type": "color"
+      },
+      "ink-on-dark": {
+        "$value": "{primitive.color.ink-on-dark}",
+        "$type": "color"
+      },
+      "muted": {
+        "$value": "{primitive.color.muted}",
+        "$type": "color"
+      }
+    },
+    "typography": {
+      "display": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{primitive.fontFamily.display}",
+          "fontSize": "48px",
+          "fontWeight": 600,
+          "lineHeight": "1.1",
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "body": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{primitive.fontFamily.sans}",
+          "fontSize": "16px",
+          "fontWeight": 400,
+          "lineHeight": "1.55",
+          "letterSpacing": "0em"
+        }
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.md}",
+        "$type": "dimension"
+      },
+      "card": {
+        "$value": "{primitive.radius.lg}",
+        "$type": "dimension"
+      }
+    }
+  },
+  "$extensions": {
+    "brandkit": {
+      "wcag_contrast": {
+        "primary_on_light": 14.96,
+        "accent_on_light": 4.19,
+        "ink_on_light": 14.96,
+        "ink_on_dark": 14.96
+      },
+      "print_cmyk": {
+        "primary": {
+          "cmyk": [
+            35,
+            19,
+            0,
+            83
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 137,
+          "max_plate_pct": 83,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": false,
+          "halftone_text_risk": false
+        },
+        "accent": {
+          "cmyk": [
+            0,
+            59,
+            70,
+            22
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 151,
+          "max_plate_pct": 70,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": false,
+          "halftone_text_risk": false
+        },
+        "accent-aa": {
+          "cmyk": [
+            0,
+            68,
+            81,
+            36
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 185,
+          "max_plate_pct": 81,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": false,
+          "halftone_text_risk": false
+        },
+        "accent-dark-ui": {
+          "cmyk": [
+            0,
+            51,
+            61,
+            11
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 123,
+          "max_plate_pct": 61,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": false,
+          "halftone_text_risk": false
+        },
+        "surface-light": {
+          "cmyk": [
+            0,
+            1,
+            4,
+            2
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 7,
+          "max_plate_pct": 4,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": true,
+          "halftone_text_risk": false
+        },
+        "surface-dark": {
+          "cmyk": [
+            35,
+            19,
+            0,
+            83
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 137,
+          "max_plate_pct": 83,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": false,
+          "halftone_text_risk": false
+        },
+        "ink-on-light": {
+          "cmyk": [
+            35,
+            19,
+            0,
+            83
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 137,
+          "max_plate_pct": 83,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": false,
+          "halftone_text_risk": true
+        },
+        "ink-on-dark": {
+          "cmyk": [
+            0,
+            1,
+            4,
+            2
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 7,
+          "max_plate_pct": 4,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": true,
+          "halftone_text_risk": false
+        },
+        "muted": {
+          "cmyk": [
+            10,
+            4,
+            0,
+            56
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 70,
+          "max_plate_pct": 56,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": false,
+          "halftone_text_risk": false
+        },
+        "border": {
+          "cmyk": [
+            8,
+            4,
+            0,
+            34
+          ],
+          "out_of_cmyk_gamut": false,
+          "total_ink_pct": 46,
+          "max_plate_pct": 34,
+          "tac_exceeded": false,
+          "tac_uncoated_risk": false,
+          "faint_tint_risk": false,
+          "halftone_text_risk": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "size": [
+  2400,
+  1800
+ ],
+ "table": "#f7f4ec",
+ "reach": 900,
+ "camera": {
+  "look": [
+   160,
+   -60,
+   28
+  ],
+  "turn": -22,
+  "tilt": 38,
+  "away": 1650,
+  "lens": 85,
+  "sharp": 16
+ },
+ "items": [
+  {
+   "maker": "stage/goi.py",
+   "at": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

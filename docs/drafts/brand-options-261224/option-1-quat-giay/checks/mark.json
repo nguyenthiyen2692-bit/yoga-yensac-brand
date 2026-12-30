@@ -1,0 +1,287 @@
+{
+  "check": "mark",
+  "ok": true,
+  "tool": "0.1.0",
+  "sections_sha256": "58057faae46cbf2eb3ded93c17a22b1ba4923b5240772e625611788d6f85a398",
+  "files": [
+    {
+      "path": "mark/master.svg",
+      "sha256": "511c8265efa5426e87371e98fdc3d1b54be9bca9ef9d8bb8033edc313e3d63b7"
+    },
+    {
+      "path": "mark/small.svg",
+      "sha256": "7727c406b98dba9ef39218ee650ecd01f71562e6b6b2823b6aef52cf19a40c7c"
+    },
+    {
+      "path": "mark/seal.svg",
+      "sha256": "a1dd3014d9892dc892eafc95013cc040b2a4bcf3ef1578b89e4cab8ba592a013"
+    }
+  ],
+  "result": {
+    "ok": true,
+    "colours": [
+      "#1c232b",
+      "#c8402b"
+    ],
+    "surfaces": [
+      {
+        "surface": "fan-leaf",
+        "material": "uncoated-board",
+        "mark_width_mm": 8,
+        "form": "seal",
+        "thinnest_part_mm": 0.503,
+        "narrowest_gap_mm": 0.536,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "fan-sleeve",
+        "material": "uncoated-board",
+        "mark_width_mm": 74,
+        "form": "small",
+        "thinnest_part_mm": 0.356,
+        "narrowest_gap_mm": 0.283,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "fan-slow-leaf",
+        "material": "uncoated-board",
+        "mark_width_mm": 8,
+        "form": "seal",
+        "thinnest_part_mm": 0.503,
+        "narrowest_gap_mm": 0.536,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "fan-slow-sleeve",
+        "material": "uncoated-board",
+        "mark_width_mm": 74,
+        "form": "small",
+        "thinnest_part_mm": 0.356,
+        "narrowest_gap_mm": 0.283,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "letter",
+        "material": "uncoated-board",
+        "mark_width_mm": 92,
+        "form": "small",
+        "thinnest_part_mm": 0.442,
+        "narrowest_gap_mm": 0.352,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "letter-back",
+        "material": "uncoated-board",
+        "mark_width_mm": 9,
+        "form": "seal",
+        "thinnest_part_mm": 0.566,
+        "narrowest_gap_mm": 0.603,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "pull-card",
+        "material": "uncoated-board",
+        "mark_width_mm": 8,
+        "form": "seal",
+        "thinnest_part_mm": 0.503,
+        "narrowest_gap_mm": 0.536,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "pull-sleeve",
+        "material": "uncoated-board",
+        "mark_width_mm": 92,
+        "form": "small",
+        "thinnest_part_mm": 0.442,
+        "narrowest_gap_mm": 0.352,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "cards",
+        "material": "uncoated-board",
+        "mark_width_mm": 62,
+        "form": "small",
+        "thinnest_part_mm": 0.298,
+        "narrowest_gap_mm": 0.237,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      }
+    ],
+    "screen": {
+      "width_px": 160,
+      "thinnest_part_px": 0.06,
+      "narrowest_gap_px": 0.06,
+      "note": "measured only; no standard sets a limit, so an owner judges it by eye"
+    }
+  }
+}

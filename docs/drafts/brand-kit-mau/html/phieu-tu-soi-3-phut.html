@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1240, initial-scale=1.0" />
+  <title>Phiếu Tự Soi Thói Quen Cơ Thể 3 Phút — A4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 12mm;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1240px;
+      height: 1754px;
+      overflow: hidden;
+      background: #FAF7F2;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      color: #2E3330;
+    }
+    @media print {
+      html, body { width: auto; height: auto; overflow: visible; background: #FFFFFF; }
+      .page { box-shadow: none; padding: 0; width: 100%; height: auto; }
+    }
+    .page {
+      width: 1240px;
+      height: 1754px;
+      padding: 58px 66px 46px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #FAF7F2;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding-bottom: 24px;
+      border-bottom: 2px solid #D9E1DA;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+    .brand-name {
+      font-family: 'Lora', serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #3F5E4D;
+    }
+    .brand-sub {
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      color: #6B8E78;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 46px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: #3F5E4D;
+    }
+    .draft-pill {
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1.5px solid #C6D5C9;
+      color: #3F5E4D;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      white-space: nowrap;
+    }
+    .safety-box {
+      background: #FCF5EC;
+      border: 1.5px solid #C9AD8E;
+      border-left: 7px solid #A68A6D;
+      border-radius: 16px;
+      padding: 18px 24px;
+      font-size: 16.5px;
+      line-height: 1.48;
+      color: #2E3330;
+    }
+    .safety-box strong { color: #7C5836; }
+    .section-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: #3F5E4D;
+      margin-bottom: 12px;
+    }
+    .section-desc {
+      font-size: 16.5px;
+      color: #4D5651;
+      margin-bottom: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      background: #FFFFFF;
+      border: 1.5px solid #DCD6CA;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    th {
+      background: #EEF2EE;
+      color: #3F5E4D;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 15px 16px;
+      text-align: left;
+      border-bottom: 1.5px solid #DCD6CA;
+    }
+    th.center, td.center {
+      text-align: center;
+      width: 74px;
+    }
+    td {
+      padding: 17px 16px;
+      font-size: 16.5px;
+      line-height: 1.44;
+      vertical-align: top;
+      border-bottom: 1px solid #ECE7DD;
+    }
+    tr:last-child td { border-bottom: none; }
+    .checkbox {
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      border: 2px solid #6B8E78;
+      border-radius: 6px;
+      margin-top: 2px;
+    }
+    .q-title {
+      font-weight: 700;
+      color: #3F5E4D;
+      display: block;
+      margin-bottom: 3px;
+    }
+    .breath-box {
+      background: #EEF2EE;
+      border: 1.5px solid #C6D5C9;
+      border-radius: 18px;
+      padding: 24px 28px;
+    }
+    .breath-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 14px;
+    }
+    .b-step {
+      background: #FFFFFF;
+      border: 1px solid #D9E1DA;
+      border-radius: 14px;
+      padding: 16px 18px;
+      font-size: 15.8px;
+      line-height: 1.45;
+    }
+    .b-step > strong:first-child {
+      display: block;
+      color: #3F5E4D;
+      font-size: 16.5px;
+      margin-bottom: 6px;
+    }
+    .cta-box {
+      background: #3F5E4D;
+      color: #FAF7F2;
+      border-radius: 18px;
+      padding: 24px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+    .cta-label {
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      color: #C7D8CC;
+      margin-bottom: 6px;
+    }
+    .cta-quote {
+      font-family: 'Lora', serif;
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #FFFFFF;
+    }
+    .cta-pdpl {
+      max-width: 350px;
+      font-size: 14.5px;
+      line-height: 1.45;
+      color: #DCE6DF;
+      border-left: 1.5px solid #6B8E78;
+      padding-left: 20px;
+    }
+    .ogl-footer {
+      font-size: 12.8px;
+      line-height: 1.4;
+      color: #626B66;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header">
+      <div>
+        <div class="brand-row">
+          <svg width="52" height="52" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="1.5" />
+            <path d="M 24 72 A 38 38 0 1 1 96 72" stroke="#6B8E78" stroke-width="4" stroke-linecap="round" />
+            <path d="M 36 74 A 25 25 0 1 1 84 74" stroke="#3F5E4D" stroke-width="3" stroke-linecap="round" />
+            <line x1="28" y1="86" x2="92" y2="86" stroke="#A68A6D" stroke-width="2.6" stroke-linecap="round" />
+            <circle cx="60" cy="56" r="5.5" fill="#A68A6D" />
+          </svg>
+          <div>
+            <div class="brand-name">Yoga Đúng Biên Độ</div>
+            <div class="brand-sub">THẢM TẬP AN TÂM · CHỈNH TỪ ĐỜI THƯỜNG</div>
+          </div>
+        </div>
+        <h1>Phiếu Tự Soi Thói Quen Cơ Thể 3 Phút</h1>
+      </div>
+      <span class="draft-pill">MẪU LEAD MAGNET (MỨC 1)</span>
+    </div>
+
+    <div class="safety-box">
+      <strong>Ranh giới an toàn bắt buộc:</strong> Phiếu này <strong>không thay thế bác sĩ</strong> và không dùng để chẩn đoán hay loại trừ bệnh. Nếu chị đang có <strong>đau ngực</strong>, <strong>đau lưng kèm mất cảm giác/tê yếu ở 1 hoặc cả 2 chân</strong>, <strong>tê vùng yên ngựa</strong>, <strong>rối loạn tiêu tiểu</strong>, <strong>đau lưng sau tai nạn nặng</strong>, <strong>chóng mặt kèm nhìn đôi/khó nói</strong> hoặc <strong>khó thở dữ dội khi nghỉ</strong>: dừng vận động ngay, <strong>tuyệt đối không tự lái xe</strong>, gọi <strong>115</strong> hoặc đến khoa cấp cứu gần nhất.
+    </div>
+
+    <div>
+      <div class="section-title">Phần 1 — 5 Mục tự soi nhanh tại bàn làm việc (0 PII)</div>
+      <div class="section-desc">Đánh dấu Có hoặc Chưa. Nếu có mục đang ở cột Chưa, chỉ cần chọn <strong>1 điểm dễ chỉnh nhất hôm nay</strong> bằng đồ sẵn có.</div>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:46px;">#</th>
+            <th style="width:420px;">Câu hỏi tự soi</th>
+            <th class="center">Có</th>
+            <th class="center">Chưa</th>
+            <th>Gợi ý Chỉnh Từ Đời Thường</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1</strong></td>
+            <td><span class="q-title">Ghế &amp; hai bàn chân</span>Lưng dưới có tựa ghế và hai bàn chân đặt phẳng vững trên sàn không?</td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td>Ngồi sát lưng ghế (có thể cuộn khăn nhỏ đỡ thắt lưng); nếu chân hẫng thì kê thêm chồng sách chắc chắn dưới chân.</td>
+          </tr>
+          <tr>
+            <td><strong>2</strong></td>
+            <td><span class="q-title">Tầm mắt với màn hình</span>Màn hình có thẳng trước mặt, cách mắt 50–100 cm, cạnh trên ngang hoặc hơi dưới tầm mắt không?</td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td>Đưa màn hình về chính giữa; kê laptop lên hộp/giá và dùng bàn phím, chuột rời nếu làm việc lâu.</td>
+          </tr>
+          <tr>
+            <td><strong>3</strong></td>
+            <td><span class="q-title">Bàn phím, chuột &amp; cổ tay</span>Phím và chuột có đặt sát thân để khuỷu tay thả rơi tự nhiên và cổ tay thẳng hàng không?</td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td>Kéo phím và chuột sát gần bụng để cầu vai không nhón lên, giữ cổ tay thẳng thay vì gập ngửa.</td>
+          </tr>
+          <tr>
+            <td><strong>4</strong></td>
+            <td><span class="q-title">Đổi tư thế trong ngày</span>Chị có đứng dậy đi vài bước hoặc đổi tư thế mỗi giờ làm việc không?</td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td>OSHA gợi ý nghỉ khỏi tác vụ màn hình 5 phút mỗi giờ để đứng lên đi lại nhẹ nhàng (nhịp nghỉ, không phải liều tập ép buộc).</td>
+          </tr>
+          <tr>
+            <td><strong>5</strong></td>
+            <td><span class="q-title">Nhịp thở &amp; vai gáy</span>Lúc tập trung làm việc, vai chị có thả lỏng và hơi thở có đi qua mũi êm ái không?</td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td class="center"><span class="checkbox"></span></td>
+            <td>Mỗi khi phát hiện vai nhón sát tai hoặc hàm cắn chặt, thả vai xuống và thực hành 2 phút thở êm ở Phần 2.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="breath-box">
+      <div class="section-title" style="margin-bottom:4px;">Phần 2 — Thở Để Hạ Nhiệt 2 phút ngay tại ghế</div>
+      <div style="font-size:16px; color:#424B46;">Lựa chọn sư phạm nội bộ giúp làm dịu nhịp thở giữa ngày — không nín thở, không ép đếm cứng nhắc.</div>
+      <div class="breath-steps">
+        <div class="b-step">
+          <strong>1. Tư thế vững vàng</strong>
+          Ngồi tựa lưng vững vào thành ghế, hai bàn chân chạm sàn phẳng, tay đặt nhẹ trên đùi, thả lỏng quai hàm và vai.
+        </div>
+        <div class="b-step">
+          <strong>2. Hít êm, thở mềm</strong>
+          Hít vào nhẹ nhàng qua mũi, rồi để hơi thở ra chậm và mềm hơn một chút khoảng 8–12 chu kỳ tự nhiên, không gắng sức.
+        </div>
+        <div class="b-step">
+          <strong>3. Điểm dừng an toàn</strong>
+          Nếu hụt hơi, chóng mặt hoặc bồn chồn: dừng ngay về thở tự nhiên. Người mắc <strong>COPD nặng</strong> cần hỏi bác sĩ trước khi tập.
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <div>
+        <div class="cta-label">BƯỚC TIẾP THEO · ĐÚNG 1 LỜI MỜI DUY NHẤT</div>
+        <div class="cta-quote">«Nhắn tin thói quen ngồi/thở hằng ngày của chị để em sàng lọc tiêu chí an toàn vận động trước khi tập»</div>
+      </div>
+      <div class="cta-pdpl">
+        <strong>Lưu ý PDPL:</strong> Không gửi bệnh án, ảnh phim chụp hay SĐT dưới bình luận công khai. Chị sẽ nhận biểu mẫu riêng có Consent Opt-in bảo mật ngoài chat.
+      </div>
+      <div class="cta-pdpl" style="margin-top:10px;">
+        <strong>Lớp online</strong> · Fanpage: <strong>facebook.com/yensac10</strong> · Liên hệ qua inbox Fanpage để biết thêm thông tin.
+      </div>
+    </div>
+
+    <div class="ogl-footer">
+      <span>Contains public sector information licensed under the Open Government Licence v3.0. Phần trình bày và lựa chọn sư phạm tại ghế do Yoga Đúng Biên Độ biên soạn (Pack #2/#3).</span>
+      <span style="white-space:nowrap;">Duyệt Mức 2 · 24/12/2026</span>
+    </div>
+  </div>
+</body>
+</html>

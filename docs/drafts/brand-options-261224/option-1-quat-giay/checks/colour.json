@@ -1,0 +1,158 @@
+{
+  "check": "colour",
+  "ok": false,
+  "tool": "0.1.0",
+  "sections_sha256": "5e6474fc8f8c37088eef325493cbb1a6598069e509a6f37261784481897050af",
+  "files": [],
+  "result": {
+    "ok": false,
+    "verified": false,
+    "surfaces": [
+      {
+        "surface": "fan-leaf",
+        "material": "uncoated-board",
+        "colours": [],
+        "state": "not verified",
+        "why": "the profile Euroscale Uncoated v2 is not on this machine"
+      },
+      {
+        "surface": "fan-sleeve",
+        "material": "uncoated-board",
+        "colours": [],
+        "state": "not verified",
+        "why": "the profile Euroscale Uncoated v2 is not on this machine"
+      },
+      {
+        "surface": "fan-slow-leaf",
+        "material": "uncoated-board",
+        "colours": [],
+        "state": "not verified",
+        "why": "the profile Euroscale Uncoated v2 is not on this machine"
+      },
+      {
+        "surface": "fan-slow-sleeve",
+        "material": "uncoated-board",
+        "colours": [],
+        "state": "not verified",
+        "why": "the profile Euroscale Uncoated v2 is not on this machine"
+      },
+      {
+        "surface": "letter",
+        "material": "uncoated-board",
+        "colours": [],
+        "state": "not verified",
+        "why": "the profile Euroscale Uncoated v2 is not on this machine"
+      },
+      {
+        "surface": "letter-back",
+        "material": "uncoated-board",
+        "colours": [],
+        "state": "not verified",
+        "why": "the profile Euroscale Uncoated v2 is not on this machine"
+      },
+      {
+        "surface": "pull-card",
+        "material": "uncoated-board",
+        "colours": [],
+        "state": "not verified",
+        "why": "the profile Euroscale Uncoated v2 is not on this machine"
+      },
+      {
+        "surface": "pull-sleeve",
+        "material": "uncoated-board",
+        "colours": [],
+        "state": "not verified",
+        "why": "the profile Euroscale Uncoated v2 is not on this machine"
+      },
+      {
+        "surface": "cards",
+        "material": "uncoated-board",
+        "colours": [],
+        "state": "not verified",
+        "why": "the profile Euroscale Uncoated v2 is not on this machine"
+      }
+    ],
+    "pairs": [
+      {
+        "pair": "ink on paper",
+        "use": "text",
+        "contrast": 14.95,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      },
+      {
+        "pair": "ink on mist",
+        "use": "text",
+        "contrast": 9.66,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      },
+      {
+        "pair": "paper on ink",
+        "use": "text",
+        "contrast": 14.95,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      },
+      {
+        "pair": "seal on paper",
+        "use": "graphic",
+        "contrast": 4.68,
+        "limit": {
+          "id": "contrast-graphic",
+          "value": 3.0,
+          "basis": "standard",
+          "evidence": [
+            "wcag-non-text-contrast"
+          ]
+        }
+      },
+      {
+        "pair": "ink on mist-pale",
+        "use": "text",
+        "contrast": 11.47,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      },
+      {
+        "pair": "ink on peach",
+        "use": "text",
+        "contrast": 10.92,
+        "limit": {
+          "id": "contrast-text",
+          "value": 4.5,
+          "basis": "standard",
+          "evidence": [
+            "wcag-text-contrast-min"
+          ]
+        }
+      }
+    ],
+    "findings": [],
+    "note": "Measured through the profile with paper white as white. A press proof is still needed."
+  }
+}

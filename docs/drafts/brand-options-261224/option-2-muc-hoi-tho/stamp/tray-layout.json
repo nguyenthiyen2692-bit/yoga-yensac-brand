@@ -1,0 +1,61 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "base",
+    "back",
+    "front",
+    "left",
+    "right"
+   ],
+   "colour": "clay"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "base"
+   ],
+   "file": "stamp/tray-guides.svg",
+   "x": 8.0,
+   "y": 8.0,
+   "width": 64.0
+  }
+ ],
+ "items": [
+  {
+   "panel": "base",
+   "kind": "mark",
+   "x": 14.0,
+   "y": 14.0,
+   "width": 14.0
+  },
+  {
+   "panel": "base",
+   "kind": "text",
+   "x": 56.0,
+   "y": 24.0,
+   "size_mm": 2.4,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "MỰC SON",
+    "CHU SA"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "base",
+   "kind": "text",
+   "x": 40.0,
+   "y": 54.0,
+   "size_mm": 2.75,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Khay đựng dấu triện & hộp mực — cất sau khi tập."
+   ],
+   "align": "middle"
+  }
+ ]
+}

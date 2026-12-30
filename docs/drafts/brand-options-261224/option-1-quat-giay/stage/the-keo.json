@@ -1,0 +1,44 @@
+{
+ "size": [
+  2400,
+  1800
+ ],
+ "table": "#f7f4ec",
+ "reach": 620,
+ "camera": {
+  "look": [
+   4,
+   -8,
+   0
+  ],
+  "turn": 0,
+  "tilt": 62,
+  "away": 760,
+  "lens": 85,
+  "sharp": 16
+ },
+ "items": [
+  {
+   "maker": "stage/the_keo.py",
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    77.5,
+    7.5,
+    0
+   ],
+   "turn": 180,
+   "grip": 0.5,
+   "base": 1.0,
+   "pitch": 8,
+   "width": 55,
+   "seal_turn": 180
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "front"
+   ],
+   "colour": "mist-pale"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "front"
+   ],
+   "file": "letter/letter-back.svg",
+   "x": 7.757,
+   "y": 15.568,
+   "width": 407.753
+  }
+ ],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "mark",
+   "x": 398.0,
+   "y": 3.5,
+   "width": 9,
+   "recolour": {
+    "seal": "ink"
+   }
+  }
+ ]
+}

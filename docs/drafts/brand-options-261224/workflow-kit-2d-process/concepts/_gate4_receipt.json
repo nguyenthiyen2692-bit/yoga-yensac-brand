@@ -1,0 +1,13 @@
+{
+  "concept": "board_1_digital_live.png",
+  "concept_sha256": "ccd7472f7648f06e065a1c8e8faa21932b812e3a7ecbca4c4f4b82443262a087",
+  "master_svg": "_00_master_lockup.svg",
+  "master_svg_sha256": "1a1a962cc701dc6018ce3e5a61f3e059536f138869e41cf657815791d6e6ba34",
+  "style": "organic",
+  "micro_mode": "avatar40",
+  "iou_pct": 87.61,
+  "min_iou": 85.0,
+  "audit_errors": 0,
+  "audit_warnings": 0,
+  "passed": true
+}

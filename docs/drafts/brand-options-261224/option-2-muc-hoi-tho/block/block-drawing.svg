@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="340.0mm" height="190.0mm" viewBox="0 0 340.0 190.0">
+  <rect width="340.0" height="190.0" fill="#fbf8f2"/>
+  <g stroke="#1c232b" stroke-width="0.6" fill="none">
+    <rect x="28" y="42" width="180" height="84" rx="6" fill="#c79e72"/>
+    <rect x="64" y="42" width="46" height="84" fill="#e6dfd3" stroke="#1c232b"/>
+    <rect x="234" y="54" width="76" height="72" rx="4" fill="#c79e72"/>
+    <rect x="234" y="72" width="76" height="36" fill="#e6dfd3" stroke="#1c232b"/>
+  </g>
+  <g fill="#1c232b" font-family="Be Vietnam Pro, sans-serif" font-size="6.5">
+    <text x="28" y="24" font-size="8.5" font-weight="600" data-text="Bản vẽ kỹ thuật: Gạch Kê Gỗ Bần &amp; Đai Ôm">Bản vẽ kỹ thuật: Gạch Kê Gỗ Bần &amp; Đai Ôm</text>
+    <text x="28" y="156" data-text="Gạch kê gỗ bần tự nhiên 228 × 152 × 76 mm — cạnh bo bán kính 8 mm, mặt nhám tự nhiên">Gạch kê gỗ bần tự nhiên 228 × 152 × 76 mm — cạnh bo bán kính 8 mm, mặt nhám tự nhiên</text>
+    <text x="28" y="168" data-text="Đai giấy mỹ thuật 471 × 64 mm (300 gsm) gập ôm bốn mặt — giữ đai khi không dùng để giữ nếp góc">Đai giấy mỹ thuật 471 × 64 mm (300 gsm) gập ôm bốn mặt — giữ đai khi không dùng để giữ nếp góc</text>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+{
+  "poses": [
+    {
+      "name": "Đai đất nung ôm sổ gấp",
+      "turn": 28,
+      "tilt": 24,
+      "glued": [
+        [
+          "journal-band:glue",
+          "journal-band:back"
+        ]
+      ],
+      "packs": [
+        {
+          "surface": "journal-band",
+          "root": "front",
+          "at": [
+            -35.5,
+            0.0,
+            48.0
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "down": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "inside": "stone",
+          "folds": {
+            "side-l": 90.0,
+            "glue": 90.0,
+            "side-r": 90.0,
+            "back": 90.0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "front"
+   ],
+   "colour": "mist"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "front"
+   ],
+   "file": "fan/leaf.svg",
+   "x": 45.869,
+   "y": 25.159,
+   "width": 309.132
+  }
+ ],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 267.871,
+   "y": 34.599,
+   "size_mm": 7.0,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Mở"
+   ],
+   "align": "middle",
+   "turn": 25.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 281.993,
+   "y": 41.95,
+   "size_mm": 7.0,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "tới"
+   ],
+   "align": "middle",
+   "turn": 30.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 295.421,
+   "y": 50.505,
+   "size_mm": 7.0,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "chỗ"
+   ],
+   "align": "middle",
+   "turn": 35.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 308.052,
+   "y": 60.197,
+   "size_mm": 7.0,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "hôm"
+   ],
+   "align": "middle",
+   "turn": 40.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 319.79,
+   "y": 70.953,
+   "size_mm": 7.0,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "nay"
+   ],
+   "align": "middle",
+   "turn": 45.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 330.546,
+   "y": 82.691,
+   "size_mm": 7.0,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "còn"
+   ],
+   "align": "middle",
+   "turn": 50.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 340.238,
+   "y": 95.322,
+   "size_mm": 7.0,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "dễ"
+   ],
+   "align": "middle",
+   "turn": 55.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 348.793,
+   "y": 108.75,
+   "size_mm": 7.0,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "chịu"
+   ],
+   "align": "middle",
+   "turn": 60.0
+  },
+  {
+   "panel": "front",
+   "kind": "mark",
+   "x": 354.0,
+   "y": 116.077,
+   "width": 8,
+   "recolour": {
+    "seal": "ink"
+   },
+   "turn": 65.0
+  }
+ ]
+}

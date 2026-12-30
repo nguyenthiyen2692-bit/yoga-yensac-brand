@@ -1,0 +1,65 @@
+{
+ "size": [
+  2400,
+  1600
+ ],
+ "table": "#dfd9cb",
+ "reach": 900,
+ "camera": {
+  "look": [
+   84,
+   -6,
+   5
+  ],
+  "turn": 0,
+  "tilt": 58,
+  "away": 1560,
+  "lens": 85,
+  "sharp": 22
+ },
+ "sun": -62,
+ "sun_high": 32,
+ "items": [
+  {
+   "label": "fan-leaf",
+   "maker": "stage/fan.py",
+   "fan": "open",
+   "open": 130,
+   "at": [
+    -8,
+    -60,
+    0
+   ],
+   "turn": 0
+  },
+  {
+   "pack": "stage/sleeve.json",
+   "at": [
+    268,
+    72,
+    0
+   ],
+   "turn": 180,
+   "look": {
+    "rough": 0.7,
+    "coat": 0,
+    "grain": 0.3
+   }
+  },
+  {
+   "label": "fan-leaf",
+   "maker": "stage/fan.py",
+   "fan": "shut",
+   "out": 78,
+   "low": 3,
+   "at": [
+    268,
+    72,
+    0
+   ],
+   "turn": 180
+  }
+ ],
+ "light": 1.25,
+ "sky": 0.5
+}

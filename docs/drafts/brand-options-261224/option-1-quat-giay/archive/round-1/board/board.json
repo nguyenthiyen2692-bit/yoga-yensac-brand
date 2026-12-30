@@ -1,0 +1,93 @@
+{
+ "scene": "stage/family.json",
+ "crop": [
+  0,
+  0.0667,
+  1
+ ],
+ "pattern": {
+  "file": "screen/post-2.svg",
+  "crop": [
+   30,
+   66,
+   78
+  ]
+ },
+ "sample": "Mở tới đâu",
+ "inks": [
+  "ink",
+  "seal",
+  "mist",
+  "peach",
+  "paper"
+ ],
+ "front": {
+  "file": "screen/cover.svg",
+  "crop": [
+   79,
+   0,
+   85
+  ]
+ },
+ "objects": [
+  {
+   "scene": "stage/family.json",
+   "name": "Cả bộ",
+   "line": "Chín món, một nét mực. Món nào cũng mở ra được, và dừng ở đâu cũng được."
+  },
+  {
+   "scene": "stage/quat-hom-nay.json",
+   "name": "Quạt Hôm Nay",
+   "line": "Mở quạt tới chỗ còn dễ chịu rồi kẹp lại. Hôm khác mở tới chỗ khác."
+  },
+  {
+   "scene": "stage/quat-tho-cham.json",
+   "name": "Quạt Thở Chậm",
+   "line": "Mở ra khi hít vào, khép lại khi thở ra."
+  },
+  {
+   "scene": "stage/thu.json",
+   "name": "Thư Gấp Thành Quạt",
+   "line": "Thư chào học viên mới. Đọc xong gấp theo nếp, thư thành quạt."
+  },
+  {
+   "scene": "stage/the-xoe.json",
+   "name": "Thẻ Xòe",
+   "line": "Mười thẻ, một chốt. Chọn vài thẻ cho hôm nay, phần còn lại khép lại."
+  },
+  {
+   "scene": "stage/the-keo.json",
+   "name": "Thẻ Kéo",
+   "line": "Thẻ của tháng. Kéo lên từng dòng, dừng ở đâu kẹp ở đó."
+  },
+  {
+   "scene": "stage/day.json",
+   "name": "Dây Tới Đây",
+   "line": "Dây tập 2,44 m. Mực đậm ở đầu nắm, thưa dần về phía xa. Kẹp đứng ở chỗ hôm nay."
+  },
+  {
+   "scene": "stage/goi.json",
+   "name": "Gối Ba Tầng",
+   "line": "Ba tấm, một quai. Rút một tấm là thấp xuống một tầng."
+  },
+  {
+   "scene": "stage/kep.json",
+   "name": "Kẹp Son",
+   "line": "Món nhỏ nhất, có mặt ở mọi món. Màu đỏ luôn nghĩa là: hôm nay tới đây."
+  }
+ ],
+ "screens": [
+  "screen/avatar.png",
+  "screen/cover.png",
+  "screen/post-1.png",
+  "screen/post-2.png",
+  "screen/post-3.png"
+ ],
+ "open": [
+  "Chưa món nào được in, may hay ráp. Mọi ảnh là ảnh dựng từ file.",
+  "Câu chữ là bản nháp, chờ người dạy sửa và duyệt.",
+  "Giấy, nan, keo và độ khít của quạt phải theo xưởng làm quạt.",
+  "Độ dày nhồi, độ phồng và đường may của gối chưa thử.",
+  "Lực kẹp và khe mở 4,3 mm là số tính. Kẹp nhỏ, cần kiểm an toàn cho nhà có trẻ em."
+ ]
+}

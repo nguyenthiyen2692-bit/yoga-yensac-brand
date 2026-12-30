@@ -1,0 +1,315 @@
+{
+  "check": "mark",
+  "ok": true,
+  "tool": "0.1.0",
+  "sections_sha256": "b67ecc36c314190731ccd92ee048ecbd586a34c5aecf8f4e8377877089210d53",
+  "files": [
+    {
+      "path": "mark/master.svg",
+      "sha256": "3c460bdf2b79152dc16c76fd365b806442005ec4cb36ed744d2236e44ea19f91"
+    },
+    {
+      "path": "mark/small.svg",
+      "sha256": "a44d04bc8c4382f55408dd67cd4101b3b9d52de3b34526925676269a374919f3"
+    },
+    {
+      "path": "mark/seal.svg",
+      "sha256": "f09eda93b205f1cd5452a6e44187a844b610af9c8044b48976f57229c1930356"
+    }
+  ],
+  "result": {
+    "ok": true,
+    "colours": [
+      "#1c232b",
+      "#c8523b"
+    ],
+    "surfaces": [
+      {
+        "surface": "wheel-breath-disc",
+        "material": "uncoated-board",
+        "mark_width_mm": 14.0,
+        "form": "seal",
+        "thinnest_part_mm": 1.991,
+        "narrowest_gap_mm": 2.193,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "wheel-breath-sleeve",
+        "material": "uncoated-board",
+        "mark_width_mm": 52.0,
+        "form": "small",
+        "thinnest_part_mm": 0.33,
+        "narrowest_gap_mm": 0.344,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "wheel-joint-disc",
+        "material": "uncoated-board",
+        "mark_width_mm": 14.0,
+        "form": "seal",
+        "thinnest_part_mm": 1.991,
+        "narrowest_gap_mm": 2.193,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "wheel-joint-sleeve",
+        "material": "uncoated-board",
+        "mark_width_mm": 52.0,
+        "form": "small",
+        "thinnest_part_mm": 0.33,
+        "narrowest_gap_mm": 0.344,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "stamp-tray",
+        "material": "uncoated-board",
+        "mark_width_mm": 14.0,
+        "form": "seal",
+        "thinnest_part_mm": 1.991,
+        "narrowest_gap_mm": 2.193,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "stamp-sleeve",
+        "material": "uncoated-board",
+        "mark_width_mm": 48.0,
+        "form": "small",
+        "thinnest_part_mm": 0.305,
+        "narrowest_gap_mm": 0.318,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "journal-sheet",
+        "material": "uncoated-board",
+        "mark_width_mm": 48.0,
+        "form": "small",
+        "thinnest_part_mm": 0.305,
+        "narrowest_gap_mm": 0.318,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "journal-band",
+        "material": "uncoated-board",
+        "mark_width_mm": 14.0,
+        "form": "seal",
+        "thinnest_part_mm": 1.991,
+        "narrowest_gap_mm": 2.193,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "folio",
+        "material": "uncoated-board",
+        "mark_width_mm": 52.0,
+        "form": "small",
+        "thinnest_part_mm": 0.33,
+        "narrowest_gap_mm": 0.344,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      },
+      {
+        "surface": "block-band",
+        "material": "uncoated-board",
+        "mark_width_mm": 48.0,
+        "form": "small",
+        "thinnest_part_mm": 0.305,
+        "narrowest_gap_mm": 0.318,
+        "limits": {
+          "part": {
+            "id": "smallest-part-uncoated-board-offset",
+            "value": 0.1524,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-positive-gpi"
+            ]
+          },
+          "gap": {
+            "id": "smallest-gap-uncoated-board-offset",
+            "value": 0.2286,
+            "basis": "printer-practice",
+            "evidence": [
+              "carton-line-reversed-gpi",
+              "min-line-reversed-quad"
+            ]
+          }
+        },
+        "findings": []
+      }
+    ],
+    "screen": {
+      "width_px": 160,
+      "thinnest_part_px": 0.38,
+      "narrowest_gap_px": 0.73,
+      "note": "measured only; no standard sets a limit, so an owner judges it by eye"
+    }
+  }
+}

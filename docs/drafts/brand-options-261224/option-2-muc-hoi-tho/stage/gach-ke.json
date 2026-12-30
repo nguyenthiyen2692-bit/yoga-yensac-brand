@@ -1,0 +1,28 @@
+{
+  "size": [1800, 1350],
+  "table": "#f7f4ec",
+  "reach": 700,
+  "sun": -42,
+  "sun_high": 38,
+  "camera": {
+    "look": [0, 0, 36],
+    "turn": 22,
+    "tilt": 32,
+    "away": 680,
+    "lens": 85,
+    "sharp": 16
+  },
+  "items": [
+    {
+      "maker": "stage/block.py",
+      "at": [0.0, 0.0, 0.0],
+      "turn": 0
+    },
+    {
+      "pack": "block/band-pose.json",
+      "at": [0.0, 0.0, 0.0],
+      "turn": 0,
+      "look": {"rough": 0.76, "coat": 0.0, "grain": 0.3}
+    }
+  ]
+}

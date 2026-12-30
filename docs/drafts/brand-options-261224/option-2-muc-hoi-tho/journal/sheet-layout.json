@@ -1,0 +1,306 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "p6"
+   ],
+   "colour": "stone"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "p1"
+   ],
+   "file": "journal/sheet-p1-guide.svg",
+   "x": 7.68,
+   "y": 53.68,
+   "width": 54.64
+  },
+  {
+   "panels": [
+    "p2"
+   ],
+   "file": "journal/sheet-p2-guide.svg",
+   "x": 7.8,
+   "y": 25.8,
+   "width": 54.4
+  },
+  {
+   "panels": [
+    "p3"
+   ],
+   "file": "journal/sheet-p3-guide.svg",
+   "x": 7.8,
+   "y": 25.8,
+   "width": 54.4
+  },
+  {
+   "panels": [
+    "p4"
+   ],
+   "file": "journal/sheet-p4-guide.svg",
+   "x": 7.8,
+   "y": 25.8,
+   "width": 54.4
+  },
+  {
+   "panels": [
+    "p5"
+   ],
+   "file": "journal/sheet-p5-guide.svg",
+   "x": 7.8,
+   "y": 25.8,
+   "width": 54.4
+  }
+ ],
+ "items": [
+  {
+   "panel": "p1",
+   "kind": "mark",
+   "x": 8.0,
+   "y": 16.648,
+   "width": 54.0
+  },
+  {
+   "panel": "p1",
+   "kind": "text",
+   "x": 8.0,
+   "y": 42.0,
+   "size_mm": 4.8,
+   "font": "display",
+   "colour": "seal-deep",
+   "lines": [
+    "Sổ Dấu Nhịp Thở"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p1",
+   "kind": "text",
+   "x": 8.0,
+   "y": 66.0,
+   "size_mm": 2.9,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Sáu trang giấy gấp",
+    "dùng kèm con dấu son.",
+    "Đóng một dấu lúc dừng,",
+    "chừa trang trắng cũng xong."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p1",
+   "kind": "text",
+   "x": 8.0,
+   "y": 114.0,
+   "size_mm": 2.0,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "GIẤY GẠO 250 GSM · GẤP NẾP"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p2",
+   "kind": "text",
+   "x": 8.0,
+   "y": 14.0,
+   "size_mm": 3.8,
+   "font": "display",
+   "colour": "seal-deep",
+   "lines": [
+    "Buổi sáng"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p2",
+   "kind": "text",
+   "x": 8.0,
+   "y": 21.0,
+   "size_mm": 2.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Chỗ ngực còn nhẹ"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p2",
+   "kind": "text",
+   "x": 35.0,
+   "y": 116.0,
+   "size_mm": 2.3,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "Đóng dấu khi vừa đủ"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "p3",
+   "kind": "text",
+   "x": 8.0,
+   "y": 14.0,
+   "size_mm": 3.8,
+   "font": "display",
+   "colour": "seal-deep",
+   "lines": [
+    "Giữa buổi"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p3",
+   "kind": "text",
+   "x": 8.0,
+   "y": 21.0,
+   "size_mm": 2.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Lúc vai bắt đầu mỏi"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p3",
+   "kind": "text",
+   "x": 35.0,
+   "y": 116.0,
+   "size_mm": 2.3,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "Đóng dấu khi vừa đủ"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "p4",
+   "kind": "text",
+   "x": 8.0,
+   "y": 14.0,
+   "size_mm": 3.8,
+   "font": "display",
+   "colour": "seal-deep",
+   "lines": [
+    "Buổi chiều"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p4",
+   "kind": "text",
+   "x": 8.0,
+   "y": 21.0,
+   "size_mm": 2.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Nhịp thở đứng lên"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p4",
+   "kind": "text",
+   "x": 35.0,
+   "y": 116.0,
+   "size_mm": 2.3,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "Đóng dấu khi vừa đủ"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "p5",
+   "kind": "text",
+   "x": 8.0,
+   "y": 14.0,
+   "size_mm": 3.8,
+   "font": "display",
+   "colour": "seal-deep",
+   "lines": [
+    "Cuối buổi"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p5",
+   "kind": "text",
+   "x": 8.0,
+   "y": 21.0,
+   "size_mm": 2.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Khi khép thảm lại"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p5",
+   "kind": "text",
+   "x": 35.0,
+   "y": 116.0,
+   "size_mm": 2.3,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "Đóng dấu khi vừa đủ"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "p6",
+   "kind": "text",
+   "x": 8.0,
+   "y": 24.0,
+   "size_mm": 4.4,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Không ghi số,",
+    "không giữ chuỗi"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p6",
+   "kind": "text",
+   "x": 8.0,
+   "y": 46.0,
+   "size_mm": 2.9,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Mỗi ô son chỉ nhắc rằng",
+    "hôm nay đã có một lần",
+    "chậm lại đúng nhịp."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "p6",
+   "kind": "text",
+   "x": 8.0,
+   "y": 112.0,
+   "size_mm": 2.2,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "YOGA ĐÚNG BIÊN ĐỘ"
+   ],
+   "align": "start"
+  }
+ ]
+}

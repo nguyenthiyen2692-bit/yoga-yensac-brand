@@ -1,0 +1,461 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "card-1",
+    "card-2",
+    "card-3",
+    "card-4",
+    "card-5",
+    "card-6",
+    "card-7",
+    "card-8",
+    "card-9",
+    "card-10"
+   ],
+   "colour": "mist-pale"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "card-1"
+   ],
+   "file": "cards/card-1.svg",
+   "x": -0.308,
+   "y": 64.727,
+   "width": 43.516
+  },
+  {
+   "panels": [
+    "card-2"
+   ],
+   "file": "cards/card-2.svg",
+   "x": -0.311,
+   "y": 64.643,
+   "width": 54.324
+  },
+  {
+   "panels": [
+    "card-3"
+   ],
+   "file": "cards/card-3.svg",
+   "x": -0.292,
+   "y": 64.84,
+   "width": 54.307
+  },
+  {
+   "panels": [
+    "card-4"
+   ],
+   "file": "cards/card-4.svg",
+   "x": -0.284,
+   "y": 65.076,
+   "width": 54.291
+  },
+  {
+   "panels": [
+    "card-5"
+   ],
+   "file": "cards/card-5.svg",
+   "x": -0.298,
+   "y": 65.36,
+   "width": 54.292
+  },
+  {
+   "panels": [
+    "card-6"
+   ],
+   "file": "cards/card-6.svg",
+   "x": -0.284,
+   "y": 65.14,
+   "width": 54.273
+  },
+  {
+   "panels": [
+    "card-7"
+   ],
+   "file": "cards/card-7.svg",
+   "x": -0.289,
+   "y": 65.332,
+   "width": 54.285
+  },
+  {
+   "panels": [
+    "card-8"
+   ],
+   "file": "cards/card-8.svg",
+   "x": -0.294,
+   "y": 65.326,
+   "width": 54.282
+  },
+  {
+   "panels": [
+    "card-9"
+   ],
+   "file": "cards/card-9.svg",
+   "x": -0.296,
+   "y": 65.115,
+   "width": 54.284
+  },
+  {
+   "panels": [
+    "card-10"
+   ],
+   "file": "cards/card-10.svg",
+   "x": 1.787,
+   "y": 65.07,
+   "width": 52.198
+  }
+ ],
+ "items": [
+  {
+   "panel": "card-1",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Thở"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-1",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Thở ra,",
+    "đừng vội."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "card-2",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Ngồi"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-2",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Ngồi yên",
+    "một lát."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "card-3",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Xoay"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-3",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Xoay vai,",
+    "chậm thôi."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "card-4",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Nằm"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-4",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Nằm xuống,",
+    "thả lỏng."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "card-5",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Đứng"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-5",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Đứng vững",
+    "hai chân."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "card-6",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Cúi"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-6",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Cúi tới chỗ",
+    "còn dễ chịu."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "card-7",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Đi"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-7",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Đi vài bước",
+    "quanh nhà."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "card-8",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Chậm"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-8",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Chậm lại",
+    "một nhịp."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "card-9",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Mở"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-9",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Mở tới đâu",
+    "cũng được."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "card-10",
+   "kind": "text",
+   "x": 47.352,
+   "y": 25.0,
+   "size_mm": 15.5,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Chỉnh"
+   ],
+   "align": "end"
+  },
+  {
+   "panel": "card-10",
+   "kind": "text",
+   "x": 47.352,
+   "y": 36.5,
+   "size_mm": 5.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Chỉnh một",
+    "chút thôi."
+   ],
+   "align": "end",
+   "leading": 1.28
+  },
+  {
+   "panel": "cover",
+   "kind": "text",
+   "x": 26.852,
+   "y": 18.0,
+   "size_mm": 19,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Thẻ"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "cover",
+   "kind": "text",
+   "x": 26.852,
+   "y": 34.5,
+   "size_mm": 19,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Xòe"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "cover",
+   "kind": "text",
+   "x": 26.852,
+   "y": 49.0,
+   "size_mm": 6.6,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "10 thẻ, 1 kẹp"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "cover",
+   "kind": "mark",
+   "x": 19.675,
+   "y": 77.0,
+   "width": 62,
+   "recolour": {
+    "seal": "ink"
+   },
+   "turn": 90
+  },
+  {
+   "panel": "cover",
+   "kind": "text",
+   "x": 20.852,
+   "y": 31.0,
+   "size_mm": 2.2,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Lớp online",
+    "Fanpage: facebook.com/yensac10",
+    "Liên hệ qua inbox Fanpage",
+    "để biết thêm thông tin"
+   ],
+   "align": "middle",
+   "leading": 1.12,
+   "turn": 90
+  }
+ ]
+}

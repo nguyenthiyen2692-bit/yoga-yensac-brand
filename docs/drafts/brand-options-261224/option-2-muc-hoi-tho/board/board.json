@@ -1,0 +1,102 @@
+{
+  "scene": "stage/family.json",
+  "crop": [0.0, 0.03, 1.0],
+  "pattern": {
+    "file": "screen/post-2.svg",
+    "crop": [30, 50, 560]
+  },
+  "sample": "Vừa biên độ",
+  "inks": ["ink", "seal", "seal-deep", "stone", "clay", "paper"],
+  "front": {
+    "scene": "stage/bia.json",
+    "crop": [0.0, 0.02, 1.0]
+  },
+  "objects": [
+    {
+      "scene": "stage/family.json",
+      "name": "Cả bộ sáu món",
+      "line": "Sáu món quanh một ý: vòng mực hở, một triện son, dừng lại nơi hơi thở còn êm."
+    },
+    {
+      "scene": "stage/vong-tho.json",
+      "name": "Vòng Thở Hôm Nay",
+      "line": "Đĩa xoay 140 mm nền đá ấm trong áo giấy trượt. Xoay tới một câu vừa sức rồi giữ nguyên."
+    },
+    {
+      "scene": "stage/vong-khop.json",
+      "name": "Vòng Khớp Hôm Nay",
+      "line": "Cùng kiểu đĩa xoay, nền đất nung nhạt cho dòng khớp. Mỗi buổi chỉ chọn một vùng."
+    },
+    {
+      "scene": "stage/hop-dau.json",
+      "name": "Hộp Dấu Nhịp Thở",
+      "line": "Triện gỗ 24 × 24 × 58 mm và hộp mực son chu sa trong khay kéo giấy đất nung."
+    },
+    {
+      "scene": "stage/so-dau.json",
+      "name": "Sổ Dấu Nhịp Thở",
+      "line": "Giấy gấp chữ chi sáu trang cùng đai ôm. Đóng một dấu son lúc dừng hoặc để trắng."
+    },
+    {
+      "scene": "stage/phieu-tu-soi.json",
+      "name": "Phiếu Tự Soi 3 Phút",
+      "line": "Tờ A4 gấp ba cánh gồm bảy câu hỏi thói quen cơ thể trước buổi tập đầu."
+    },
+    {
+      "scene": "stage/gach-ke.json",
+      "name": "Gạch Kê Gỗ Bần",
+      "line": "Khối gỗ bần 228 × 152 × 76 mm kèm đai giấy ôm giữa, nâng mặt sàn lên gần hơn."
+    },
+    {
+      "scene": "stage/khan-gap.json",
+      "name": "Khăn Gấp Nệm & Dây Cotton",
+      "line": "Khăn lanh thô 180 × 125 cm màu đá ấm và dây cotton dệt 2,44 m gắn nhãn dệt."
+    },
+    {
+      "scene": "stage/kich-thuoc.json",
+      "name": "Bộ đồ to chừng này",
+      "line": "Tách trà gốm cao 8,5 cm đặt cạnh đĩa xoay 14 cm và gạch gỗ bần 22,8 cm."
+    }
+  ],
+  "screens": [
+    "screen/avatar.png",
+    "screen/cover.png",
+    "screen/post-1.png",
+    "screen/post-2.png",
+    "screen/post-3.png",
+    "screen/live-frame.png"
+  ],
+  "open": [
+    "Chưa món nào được in, may hay khắc gỗ ngoài đời thật. Mọi ảnh sản phẩm là ảnh máy dựng từ file in.",
+    "Câu chữ là bản nháp, chờ người dạy sửa và duyệt từng câu.",
+    "Độ bền khoen thép của dây 2,44 m và độ trơn của đĩa xoay 140 mm cần thử trên mẫu cắt thật.",
+    "Mật độ nén khối gỗ bần và mực son khắc trên giấy gạo 250 gsm cần kiểm thử xưởng trước khi đặt số lượng."
+  ],
+  "together": ["biên độ", "Biên Độ"],
+  "drawings": [
+    {
+      "file": "stamp/stamp-drawing.svg",
+      "name": "Hộp Dấu Nhịp Thở",
+      "size": "triện 24 × 24 × 58 mm, khay 80 × 68 × 24 mm",
+      "titled": true
+    },
+    {
+      "file": "block/block-drawing.svg",
+      "name": "Gạch Kê Gỗ Bần",
+      "size": "228 × 152 × 76 mm, đai 471 × 64 mm",
+      "titled": true
+    },
+    {
+      "file": "blanket/blanket-drawing.svg",
+      "name": "Khăn Gấp Nệm & Dây Cotton",
+      "size": "khăn 180 × 125 cm, dây 2,44 m",
+      "titled": true
+    },
+    {
+      "file": "tag/tag-drawing.svg",
+      "name": "Nhãn Dệt",
+      "size": "82 × 19 mm",
+      "titled": true
+    }
+  ]
+}

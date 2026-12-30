@@ -1,0 +1,118 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "front"
+   ],
+   "colour": "peach"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "front"
+   ],
+   "file": "fan-slow/leaf.svg",
+   "x": 39.079,
+   "y": 25.318,
+   "width": 316.306
+  }
+ ],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 295.421,
+   "y": 50.505,
+   "size_mm": 5.84,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Quạt"
+   ],
+   "align": "middle",
+   "turn": 35.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 308.052,
+   "y": 60.197,
+   "size_mm": 5.84,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "cho"
+   ],
+   "align": "middle",
+   "turn": 40.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 319.79,
+   "y": 70.953,
+   "size_mm": 5.84,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "mát,"
+   ],
+   "align": "middle",
+   "turn": 45.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 330.546,
+   "y": 82.691,
+   "size_mm": 5.84,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "thở"
+   ],
+   "align": "middle",
+   "turn": 50.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 340.238,
+   "y": 95.322,
+   "size_mm": 5.84,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "chậm"
+   ],
+   "align": "middle",
+   "turn": 55.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 348.793,
+   "y": 108.75,
+   "size_mm": 5.84,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "lại."
+   ],
+   "align": "middle",
+   "turn": 60.0
+  },
+  {
+   "panel": "front",
+   "kind": "mark",
+   "x": 354.0,
+   "y": 116.077,
+   "width": 8,
+   "recolour": {
+    "seal": "ink"
+   },
+   "turn": 65.0
+  }
+ ]
+}

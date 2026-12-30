@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1440, initial-scale=1.0" />
+  <title>Bảng Nhận Diện Thương Hiệu — Yoga Đúng Biên Độ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1440px;
+      height: 1800px;
+      overflow: hidden;
+      background: linear-gradient(165deg, #FFFCF7 0%, #FFF8F0 40%, #F8FBF9 100%);
+      color: #3D4340;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+    }
+    .board {
+      width: 1440px;
+      height: 1800px;
+      padding: 58px 68px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 26px;
+      border-bottom: 1.5px solid #E8E0D4;
+    }
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .topbar-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 38px;
+      font-weight: 700;
+      color: #4B7662;
+    }
+    .topbar-sub {
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: #7DA68E;
+      margin-top: 4px;
+    }
+    .topbar-right {
+      text-align: right;
+    }
+    .badge {
+      display: inline-block;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: #EFF6F1;
+      border: 1px solid #DCE8DF;
+      color: #4B7662;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .tagline-box {
+      margin-top: 8px;
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 21px;
+      color: #5A5349;
+    }
+    .section {
+      background: #FFFFFF;
+      border: 1.5px solid #E2DDD2;
+      border-radius: 22px;
+      padding: 32px 36px;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 22px;
+    }
+    .section-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: #4B7662;
+    }
+    .section-head span {
+      font-size: 15px;
+      font-weight: 600;
+      color: #7DA68E;
+    }
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 18px;
+    }
+    .swatch {
+      border: 1.5px solid #E2DDD2;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .swatch-color {
+      height: 112px;
+      border-bottom: 1px solid #E7E2D8;
+    }
+    .swatch-info {
+      padding: 14px 14px 16px;
+    }
+    .swatch-hex {
+      font-size: 17px;
+      font-weight: 700;
+      color: #3D4340;
+      margin-bottom: 4px;
+    }
+    .swatch-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: #4B7662;
+      margin-bottom: 4px;
+    }
+    .swatch-role {
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: #58605B;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+    }
+    .type-sample {
+      padding: 22px 26px;
+      border-radius: 16px;
+      background: #FFFCF7;
+      border: 1px solid #E2DDD2;
+      margin-bottom: 16px;
+    }
+    .type-label {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      color: #7DA68E;
+      margin-bottom: 8px;
+    }
+    .font-lora {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.28;
+      color: #4B7662;
+    }
+    .font-sans {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 19px;
+      line-height: 1.55;
+      color: #3D4340;
+    }
+    .diacritic {
+      margin-top: 10px;
+      font-size: 16px;
+      color: #5B645F;
+      letter-spacing: 0.4px;
+    }
+    .logo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .logo-tile {
+      border-radius: 16px;
+      padding: 22px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 1px solid #E2DDD2;
+    }
+    .logo-tile.light { background: #FFFCF7; color: #4B7662; }
+    .logo-tile.dark { background: #4B7662; color: #FFFCF7; border-color: #4B7662; }
+    .logo-tile svg { width: 92px; height: 92px; margin-bottom: 12px; }
+    .logo-tile .l-name { font-family: 'Lora', serif; font-size: 20px; font-weight: 700; }
+    .logo-tile .l-sub { font-size: 12px; letter-spacing: 1.8px; margin-top: 4px; opacity: 0.85; }
+    .meaning-note {
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: #F3F6F4;
+      border-left: 4px solid #7DA68E;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #3D4340;
+    }
+    .camera-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .cam-item {
+      background: #FFFCF7;
+      border: 1px solid #E2DDD2;
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .cam-num {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #B89578;
+      margin-bottom: 8px;
+    }
+    .cam-item h3 {
+      font-family: 'Lora', serif;
+      font-size: 20px;
+      color: #4B7662;
+      margin-bottom: 8px;
+    }
+    .cam-item p {
+      font-size: 15.5px;
+      line-height: 1.5;
+      color: #464E49;
+    }
+    .footer-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      font-size: 15.5px;
+      color: #5E6762;
+    }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <div class="topbar">
+      <div class="topbar-left">
+        <svg width="78" height="78" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="1.5" />
+          <path d="M 24 72 A 38 38 0 1 1 96 72" stroke="#7DA68E" stroke-width="3.6" stroke-linecap="round" />
+          <path d="M 36 74 A 25 25 0 1 1 84 74" stroke="#4B7662" stroke-width="2.8" stroke-linecap="round" />
+          <line x1="28" y1="86" x2="92" y2="86" stroke="#B89578" stroke-width="2.4" stroke-linecap="round" />
+          <circle cx="60" cy="56" r="5.5" fill="#B89578" />
+        </svg>
+        <div>
+          <div class="topbar-title">Yoga Đúng Biên Độ</div>
+          <div class="topbar-sub">BẢNG NHẬN DIỆN THỊ GIÁC · THẢM TẬP AN TÂM</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="badge">MẪU THAM KHẢO MỨC 1 · TỪ KHÓA: AN TÂM</span>
+        <div class="tagline-box">«Tập đúng biên độ. Rời thảm nhẹ nhõm.»</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <h2>1. Bảng màu chuẩn theo quy tắc 60 / 30 / 10</h2>
+        <span>Dịu mắt khi đọc trên điện thoại · Hợp người trung niên &amp; dân văn phòng</span>
+      </div>
+      <div class="palette-grid">
+        <div class="swatch">
+          <div class="swatch-color" style="background:#FFFCF7;"></div>
+          <div class="swatch-info">
+            <div class="swatch-hex">#FFFCF7</div>
+            <div class="swatch-name">Kem ấm (60%)</div>
+            <div class="swatch-role">Nền bài đăng, slide, phiếu tự soi</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#FFFFFF;"></div>
+          <div class="swatch-info">
+            <div class="swatch-hex">#FFFFFF</div>
+            <div class="swatch-name">Trắng sạch</div>
+            <div class="swatch-role">Thẻ nội dung &amp; bảng kiểm A4</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#7DA68E;"></div>
+          <div class="swatch-info">
+            <div class="swatch-hex">#7DA68E</div>
+            <div class="swatch-name">Xanh xô thơm (30%)</div>
+            <div class="swatch-role">Màu chủ đạo, viền nhấn, nút chính</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#4B7662;"></div>
+          <div class="swatch-info">
+            <div class="swatch-hex">#4B7662</div>
+            <div class="swatch-name">Xanh rêu trầm</div>
+            <div class="swatch-role">Tiêu đề lớn, điểm nhấn tin cậy</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#3D4340;"></div>
+          <div class="swatch-info">
+            <div class="swatch-hex">#3D4340</div>
+            <div class="swatch-name">Than mềm</div>
+            <div class="swatch-role">Chữ đoạn văn dễ đọc hơn đen gắt</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#B89578;"></div>
+          <div class="swatch-info">
+            <div class="swatch-hex">#B89578</div>
+            <div class="swatch-name">Nâu gỗ ấm (10%)</div>
+            <div class="swatch-role">Đường kẻ mảnh &amp; cảnh báo dừng</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="section">
+        <div class="section-head">
+          <h2>2. Hệ chữ tiếng Việt miễn phí</h2>
+          <span>Google Fonts &amp; Canva</span>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">TIÊU ĐỀ · LORA (SERIF MỀM, ĐẬM CHẤT ĐIỀM TĨNH)</div>
+          <div class="font-lora">Tập vừa biên độ khớp hôm nay, để ngày mai vẫn còn muốn quay lại thảm.</div>
+          <div class="diacritic">Ă Â Đ Ê Ô Ơ Ư · ă â đ ê ô ơ ư · 0123456789</div>
+        </div>
+        <div class="type-sample" style="margin-bottom:0;">
+          <div class="type-label">NỘI DUNG &amp; PHỤ ĐỀ VIDEO · BE VIETNAM PRO</div>
+          <div class="font-sans"><strong>Cỡ chữ tối thiểu 18–24pt</strong> khi đăng ảnh Facebook để cô chú trung niên đọc rõ trên điện thoại. Câu ngắn đến trung bình, tách ý rõ từ 1 đến 5, luôn ưu tiên ngôn ngữ đời thường.</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <h2>3. Biểu tượng &amp; Ý nghĩa</h2>
+          <span>Vector tối giản</span>
+        </div>
+        <div class="logo-grid">
+          <div class="logo-tile light">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="1.5" />
+              <path d="M 24 72 A 38 38 0 1 1 96 72" stroke="#7DA68E" stroke-width="3.8" stroke-linecap="round" />
+              <path d="M 36 74 A 25 25 0 1 1 84 74" stroke="#4B7662" stroke-width="2.8" stroke-linecap="round" />
+              <line x1="28" y1="86" x2="92" y2="86" stroke="#B89578" stroke-width="2.4" stroke-linecap="round" />
+              <circle cx="60" cy="56" r="5.5" fill="#B89578" />
+            </svg>
+            <div class="l-name">Nền sáng</div>
+            <div class="l-sub">AVATAR · TÀI LIỆU</div>
+          </div>
+          <div class="logo-tile dark">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="60" r="56" fill="#355142" stroke="#7DA68E" stroke-width="1.5" />
+              <path d="M 24 72 A 38 38 0 1 1 96 72" stroke="#FFFCF7" stroke-width="3.8" stroke-linecap="round" />
+              <path d="M 36 74 A 25 25 0 1 1 84 74" stroke="#B7CEBF" stroke-width="2.8" stroke-linecap="round" />
+              <line x1="28" y1="86" x2="92" y2="86" stroke="#D5B89A" stroke-width="2.4" stroke-linecap="round" />
+              <circle cx="60" cy="56" r="5.5" fill="#D5B89A" />
+            </svg>
+            <div class="l-name">Nền tối</div>
+            <div class="l-sub">SLIDE · BÌA NHẤN</div>
+          </div>
+        </div>
+        <div class="meaning-note">
+          Hai vòng cung mở tượng trưng cho <strong>biên độ chuyển động an toàn</strong> và nhịp thở êm. Trục ngang bên dưới gợi điểm tựa thảm/ghế vững chãi, không dùng hoa sen hay tư thế uốn dẻo phô diễn.
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <h2>4. Chuẩn khung hình dạy Gói B &amp; Nguyên tắc hình ảnh</h2>
+        <span>Giữ đồng bộ qua camera lớp 6–10 người</span>
+      </div>
+      <div class="camera-grid">
+        <div class="cam-item">
+          <span class="cam-num">01 · ÁNH SÁNG</span>
+          <h3>Ánh sáng tự nhiên</h3>
+          <p>Ánh sáng ban ngày hoặc đèn trung tính chếch 45° phía trước mặt; phông tường kem/trắng sạch, không ngược sáng.</p>
+        </div>
+        <div class="cam-item">
+          <span class="cam-num">02 · KHUNG HÌNH</span>
+          <h3>Rõ trục cột sống</h3>
+          <p>Đặt máy đủ rộng thấy từ đỉnh đầu tới thảm hoặc ghế tựa để học viên dễ nhìn hướng giữ lưng trung tính.</p>
+        </div>
+        <div class="cam-item">
+          <span class="cam-num">03 · ĐẠO CỤ THẬT</span>
+          <h3>Bình thường hóa hỗ trợ</h3>
+          <p>Luôn đặt sẵn 1 ghế tựa chắc, 2 gạch tập, dây tập và khăn/chăn gấp ngay cạnh thảm trong mọi khung hình.</p>
+        </div>
+        <div class="cam-item">
+          <span class="cam-num">04 · TRÁNH TUYỆT ĐỐI</h3>
+          <h3>Không phô diễn</h3>
+          <p>Không dùng ảnh stock uốn dẻo quá đà, không đỏ chói giảm giá, không chèn mốc thời gian hay lời hứa y khoa.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-line">
+      <span>Yoga Đúng Biên Độ · Duyệt Mức 2 · 24/12/2026</span>
+      <span>Tài liệu chuẩn hóa: docs/BRAND-BUILDING-PLAYBOOK.md</span>
+    </div>
+  </div>
+</body>
+</html>

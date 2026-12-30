@@ -1,0 +1,3 @@
+{"poses":[{"name":"lying","glued":[["fan-sleeve:glue","fan-sleeve:back"]],"through":[["fan-sleeve:glue","fan-sleeve:bottom-left"],["fan-sleeve:glue","fan-sleeve:base-tuck"],["fan-sleeve:back","fan-sleeve:base-tuck"]],
+"packs":[{"surface":"fan-sleeve","root":"front","at":[-13.25,0,22.5],"across":[1,0,0],"down":[0,1,0],
+"folds":{"left":90,"right":90,"back":90,"glue":91,"base":90,"base-tuck":94,"bottom-left":90.5,"bottom-right":90.5}}]}]}

@@ -1,0 +1,64 @@
+{
+ "size": [
+  2400,
+  1700
+ ],
+ "table": "#f7f4ec",
+ "reach": 620,
+ "camera": {
+  "look": [
+   4,
+   46,
+   4
+  ],
+  "turn": 0,
+  "tilt": 62,
+  "away": 915,
+  "lens": 85,
+  "sharp": 16
+ },
+ "items": [
+  {
+   "label": "fan-slow-leaf",
+   "maker": "stage/fan.py",
+   "fan": "open",
+   "leaf": "fan-slow-leaf",
+   "opened": 21,
+   "low": 38.7,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "turn": 0
+  },
+  {
+   "maker": "stage/peg.py",
+   "at": [
+    -126.19,
+    120.38,
+    0
+   ],
+   "turn": 50.3,
+   "grip": 6.2,
+   "base": 3.3,
+   "pitch": 2,
+   "width": 60
+  },
+  {
+   "pack": "fan-slow/sleeve-pose.json",
+   "at": [
+    -104,
+    -56,
+    0
+   ],
+   "turn": 90,
+   "look": {
+    "rough": 0.72,
+    "coat": 0,
+    "grain": 0.3
+   },
+   "pose": "back up"
+  }
+ ]
+}

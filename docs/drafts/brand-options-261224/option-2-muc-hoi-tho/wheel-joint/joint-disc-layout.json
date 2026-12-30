@@ -1,0 +1,127 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "disc"
+   ],
+   "colour": "clay"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "disc"
+   ],
+   "file": "wheel-joint/joint-disc-guides.svg",
+   "x": 6.25,
+   "y": 14.758,
+   "width": 127.495
+  }
+ ],
+ "items": [
+  {
+   "panel": "disc",
+   "kind": "mark",
+   "x": 62.5,
+   "y": 86.5,
+   "width": 15.0
+  },
+  {
+   "panel": "disc",
+   "kind": "text",
+   "x": 70.0,
+   "y": 49.0,
+   "size_mm": 3.2,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "VÒNG KHỚP",
+    "HÔM NAY"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "disc",
+   "kind": "text",
+   "x": 70.0,
+   "y": 17.5,
+   "size_mm": 2.45,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "CỔ XOAY VỪA"
+   ],
+   "align": "middle"
+  },
+  {
+   "panel": "disc",
+   "kind": "text",
+   "x": 115.466,
+   "y": 43.75,
+   "size_mm": 2.45,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "VAI HẠ XUỐNG"
+   ],
+   "align": "middle",
+   "turn": 60.0
+  },
+  {
+   "panel": "disc",
+   "kind": "text",
+   "x": 115.466,
+   "y": 96.25,
+   "size_mm": 2.45,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "CỔ TAY THẲNG"
+   ],
+   "align": "middle",
+   "turn": 120.0
+  },
+  {
+   "panel": "disc",
+   "kind": "text",
+   "x": 70.0,
+   "y": 122.5,
+   "size_mm": 2.45,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "HÔNG CÂN BẰNG"
+   ],
+   "align": "middle",
+   "turn": 180.0
+  },
+  {
+   "panel": "disc",
+   "kind": "text",
+   "x": 24.534,
+   "y": 96.25,
+   "size_mm": 2.45,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "GỐI THEO CHÂN"
+   ],
+   "align": "middle",
+   "turn": 240.0
+  },
+  {
+   "panel": "disc",
+   "kind": "text",
+   "x": 24.534,
+   "y": 43.75,
+   "size_mm": 2.45,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "KHÔNG GÒ ÉP"
+   ],
+   "align": "middle",
+   "turn": 300.0
+  }
+ ]
+}

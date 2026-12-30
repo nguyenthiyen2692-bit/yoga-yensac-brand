@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" role="img" aria-label="Biểu tượng Yoga Đúng Biên Độ">
+  <title>Yoga Đúng Biên Độ — Biểu tượng Biên độ An toàn</title>
+  <!-- Nền tròn ấm nhẹ -->
+  <circle cx="60" cy="60" r="56" fill="#FAF7F2" stroke="#E2DDD2" stroke-width="1.5" />
+  <!-- Vòng cung ngoài: giới hạn biên độ an toàn mở -->
+  <path d="M 24 72 A 38 38 0 1 1 96 72" stroke="#6B8E78" stroke-width="3.2" stroke-linecap="round" />
+  <!-- Vòng cung trong: nhịp thở êm & đường cong cột sống nâng đỡ -->
+  <path d="M 36 74 A 25 25 0 1 1 84 74" stroke="#3F5E4D" stroke-width="2.4" stroke-linecap="round" />
+  <!-- Trục nền vững (mặt thảm / ghế tựa) -->
+  <line x1="28" y1="86" x2="92" y2="86" stroke="#A68A6D" stroke-width="2.2" stroke-linecap="round" />
+  <!-- Điểm tâm tĩnh tại -->
+  <circle cx="60" cy="56" r="5.5" fill="#A68A6D" />
+</svg>

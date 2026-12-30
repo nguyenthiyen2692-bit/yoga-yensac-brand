@@ -1,0 +1,257 @@
+{
+  "check": "artwork",
+  "ok": true,
+  "tool": "0.1.0",
+  "sections_sha256": "1736338b4de9c97a5a8c1db7901b3412b2e2f5e80fae5c23c2888738a2a18924",
+  "files": [
+    {
+      "path": "mark/master.svg",
+      "sha256": "511c8265efa5426e87371e98fdc3d1b54be9bca9ef9d8bb8033edc313e3d63b7"
+    },
+    {
+      "path": "mark/small.svg",
+      "sha256": "7727c406b98dba9ef39218ee650ecd01f71562e6b6b2823b6aef52cf19a40c7c"
+    },
+    {
+      "path": "mark/seal.svg",
+      "sha256": "a1dd3014d9892dc892eafc95013cc040b2a4bcf3ef1578b89e4cab8ba592a013"
+    },
+    {
+      "path": "fonts/CrimsonPro-Bold.ttf",
+      "sha256": "48f191e38355c8db100eb3ce157c20f9302a3b9a37b44a660f77ecfce3986609"
+    },
+    {
+      "path": "fonts/BeVietnamPro-Medium.ttf",
+      "sha256": "b60832bfa0fcd015158112c64d7e3fdad3b0c6287d1823f85a3103636e845268"
+    },
+    {
+      "path": "fan/leaf-dieline.svg",
+      "sha256": "0cc1b834aa181dbebcd84064f1adecf4c42ffcc6f14a869506ac4d1abdc3735d"
+    },
+    {
+      "path": "fan/leaf-artwork.svg",
+      "sha256": "dfa8e9c57e32cfa26ee32ee3c2072336ec123cc161992a07d07df1ed6f3a36c0"
+    },
+    {
+      "path": "fan/sleeve-dieline.svg",
+      "sha256": "e324153ae9efadec9b16f69a14bcb4bbcd69a9af39a90a5eb0aa0b13cbbd61d6"
+    },
+    {
+      "path": "fan/sleeve-artwork.svg",
+      "sha256": "325295405b25fec2fe526af17a7a2e25c4d00cc3637ca91da6416e6fd2d1656c"
+    },
+    {
+      "path": "fan/sleeve-pose.json",
+      "sha256": "1fddbbd6ffa276975489feecb48e8363f180277f6ad67d9c67bc29a78a24f9ef"
+    },
+    {
+      "path": "fan-slow/leaf-dieline.svg",
+      "sha256": "0cc1b834aa181dbebcd84064f1adecf4c42ffcc6f14a869506ac4d1abdc3735d"
+    },
+    {
+      "path": "fan-slow/leaf-artwork.svg",
+      "sha256": "b79c31593594034516f7ebf869b4ebed52d862298a1296c598a6cdbd332b8602"
+    },
+    {
+      "path": "fan-slow/sleeve-dieline.svg",
+      "sha256": "e324153ae9efadec9b16f69a14bcb4bbcd69a9af39a90a5eb0aa0b13cbbd61d6"
+    },
+    {
+      "path": "fan-slow/sleeve-artwork.svg",
+      "sha256": "c9663067f45da72ea0aa9bd8d0e9574fb2c36d6a746bf23b99fad36ad6930424"
+    },
+    {
+      "path": "fan-slow/sleeve-pose.json",
+      "sha256": "e54873c94fc2a7e9ae0581d8a1d895e25068e4ccb9ee7a57b0be7fdd49931384"
+    },
+    {
+      "path": "letter/letter-dieline.svg",
+      "sha256": "038999620faa7f3a5636ebc35e0a38e599368a84910226e9ec575930b8add278"
+    },
+    {
+      "path": "letter/letter-artwork.svg",
+      "sha256": "da04a58615d1f7ce4e662eadd6553aa82a0a536e4531da3e0f2c31a19ce2ee5b"
+    },
+    {
+      "path": "letter/letter-back-dieline.svg",
+      "sha256": "4eb04ecb95db1eec7ff2f854232d2a9e327290ee7e3a6f66855729d87630c5b7"
+    },
+    {
+      "path": "letter/letter-back-artwork.svg",
+      "sha256": "8eb1b8dd2d58959f77fee536109136654e189d9275b2cb17d53036be64a11cd7"
+    },
+    {
+      "path": "pull/card-dieline.svg",
+      "sha256": "d4e66831ce562351d3b42f2229afa4faa88dd1f30d4477fab69c4c224b55e9d2"
+    },
+    {
+      "path": "pull/card-artwork.svg",
+      "sha256": "9ba4a3c91142ddcd4fceda145b05061b0bd4f3e75e6f16ce7718f0f92b95e7c3"
+    },
+    {
+      "path": "pull/sleeve-dieline.svg",
+      "sha256": "a29a3dae14eb49ab26459f4fd32f95ef63fb7783cdd72cc44ac3e9399cc5941e"
+    },
+    {
+      "path": "pull/sleeve-artwork.svg",
+      "sha256": "ca999152ef4f660378b00d893b0b472ee282beceb81db36fbca9ec0e7b492d61"
+    },
+    {
+      "path": "cards/cards-dieline.svg",
+      "sha256": "ca8f494417d78bb1245c5ad8cddb7e1caceedc110c291b3f2b9fcaaf286b8338"
+    },
+    {
+      "path": "cards/cards-artwork.svg",
+      "sha256": "607502767d2db374e74e95b50d21643d640006d87203aece820fc247f25dc26e"
+    }
+  ],
+  "result": {
+    "ok": true,
+    "surfaces": [
+      {
+        "surface": "fan-leaf",
+        "panels": [
+          "front"
+        ],
+        "closest": {
+          "text_pt": 19.84,
+          "text_limit_pt": 4.0,
+          "contrast": 9.66,
+          "contrast_limit": 3.0
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 7.999997172000008
+      },
+      {
+        "surface": "fan-sleeve",
+        "panels": [
+          "back",
+          "front"
+        ],
+        "closest": {
+          "text_pt": 6.94,
+          "text_limit_pt": 4.0,
+          "contrast": 9.66,
+          "contrast_limit": 3.0
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 73.999956062
+      },
+      {
+        "surface": "fan-slow-leaf",
+        "panels": [
+          "front"
+        ],
+        "closest": {
+          "text_pt": 16.55,
+          "text_limit_pt": 4.0,
+          "contrast": 10.92,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 7.999997172000008
+      },
+      {
+        "surface": "fan-slow-sleeve",
+        "panels": [
+          "back",
+          "front"
+        ],
+        "closest": {
+          "text_pt": 6.94,
+          "text_limit_pt": 4.0,
+          "contrast": 14.95,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 73.999956062
+      },
+      {
+        "surface": "letter",
+        "panels": [
+          "front"
+        ],
+        "closest": {
+          "text_pt": 21.26,
+          "text_limit_pt": 4.0,
+          "contrast": 15.85,
+          "contrast_limit": 3.0
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 92.00022903600001
+      },
+      {
+        "surface": "letter-back",
+        "panels": [
+          "front"
+        ],
+        "closest": {},
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 9.000002902000006
+      },
+      {
+        "surface": "pull-card",
+        "panels": [
+          "front"
+        ],
+        "closest": {
+          "text_pt": 23.81,
+          "text_limit_pt": 4.0,
+          "contrast": 11.47,
+          "contrast_limit": 3.0
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 7.9999971720000005
+      },
+      {
+        "surface": "pull-sleeve",
+        "panels": [
+          "back",
+          "front"
+        ],
+        "closest": {
+          "text_pt": 6.94,
+          "text_limit_pt": 4.0,
+          "contrast": 14.95,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 92.000229036
+      },
+      {
+        "surface": "cards",
+        "panels": [
+          "card-1",
+          "card-10",
+          "card-2",
+          "card-3",
+          "card-4",
+          "card-5",
+          "card-6",
+          "card-7",
+          "card-8",
+          "card-9",
+          "cover"
+        ],
+        "closest": {
+          "text_pt": 6.24,
+          "text_limit_pt": 4.0,
+          "contrast": 11.47,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 61.999949004
+      }
+    ],
+    "findings": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "size": [1800, 1350],
+  "table": "#f7f4ec",
+  "reach": 700,
+  "sun": -42,
+  "sun_high": 38,
+  "camera": {
+    "look": [0, 0, 18],
+    "turn": 12,
+    "tilt": 44,
+    "away": 680,
+    "lens": 85,
+    "sharp": 16
+  },
+  "items": [
+    {
+      "pack": "folio/folio-pose.json",
+      "at": [0.0, 0.0, 0.0],
+      "turn": 0,
+      "look": {"rough": 0.76, "coat": 0.0, "grain": 0.3}
+    }
+  ]
+}

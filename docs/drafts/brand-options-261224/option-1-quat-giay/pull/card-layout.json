@@ -1,0 +1,124 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "front"
+   ],
+   "colour": "mist-pale"
+  }
+ ],
+ "scenes": [
+  {
+   "panels": [
+    "front"
+   ],
+   "file": "pull/card.svg",
+   "x": 12.566,
+   "y": 5.965,
+   "width": 150.947
+  }
+ ],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 85.606,
+   "y": 44,
+   "size_mm": 10.6,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Tháng này, ở nhà"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 62.952,
+   "y": 59.2,
+   "size_mm": 8.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Ngồi, nghe mình thở."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 51.307,
+   "y": 73.6,
+   "size_mm": 8.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Xoay vai, chậm thôi."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 44.36,
+   "y": 88.0,
+   "size_mm": 8.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Nghiêng người sang hai bên."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 40.782,
+   "y": 102.4,
+   "size_mm": 8.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Tay đặt lên bụng, thở ra."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 40.0,
+   "y": 116.8,
+   "size_mm": 8.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Đứng lên, đi vài bước."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 40.0,
+   "y": 131.2,
+   "size_mm": 8.4,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Chậm lại một nhịp."
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "mark",
+   "x": 16.0,
+   "y": 130.4,
+   "width": 8,
+   "recolour": {
+    "seal": "ink"
+   }
+  }
+ ]
+}

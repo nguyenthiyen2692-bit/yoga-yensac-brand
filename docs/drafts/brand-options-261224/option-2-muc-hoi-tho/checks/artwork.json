@@ -1,0 +1,311 @@
+{
+  "check": "artwork",
+  "ok": true,
+  "tool": "0.1.0",
+  "sections_sha256": "4b38b1fde203a4da195ba8bd5b2ae92b44cbf98ce9d75fc45aac59fc9eebe400",
+  "files": [
+    {
+      "path": "mark/master.svg",
+      "sha256": "3c460bdf2b79152dc16c76fd365b806442005ec4cb36ed744d2236e44ea19f91"
+    },
+    {
+      "path": "mark/small.svg",
+      "sha256": "a44d04bc8c4382f55408dd67cd4101b3b9d52de3b34526925676269a374919f3"
+    },
+    {
+      "path": "mark/seal.svg",
+      "sha256": "f09eda93b205f1cd5452a6e44187a844b610af9c8044b48976f57229c1930356"
+    },
+    {
+      "path": "fonts/Newsreader-SemiBold.ttf",
+      "sha256": "b884dcc186894f0f873a48be240dd80e5b48116a3933e2d66a0326ae4ac183ab"
+    },
+    {
+      "path": "fonts/IBMPlexMono-Medium.ttf",
+      "sha256": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755"
+    },
+    {
+      "path": "fonts/BeVietnamPro-Medium.ttf",
+      "sha256": "b60832bfa0fcd015158112c64d7e3fdad3b0c6287d1823f85a3103636e845268"
+    },
+    {
+      "path": "wheel/breath-disc-dieline.svg",
+      "sha256": "36264154ce5f3455966c4a37c925e75faa0e2379a03760968e37bd9da50e98e8"
+    },
+    {
+      "path": "wheel/breath-disc-artwork.svg",
+      "sha256": "c1697e3775524112c4b9960f98b7372e55f94a20084b823b404576ebc653be6d"
+    },
+    {
+      "path": "wheel/breath-sleeve-dieline.svg",
+      "sha256": "1586780734649972b7cc9c9ba6a12cb08f055d18c85e664a887e00e638516f1b"
+    },
+    {
+      "path": "wheel/breath-sleeve-artwork.svg",
+      "sha256": "403c046333e94f66dc63c36a55673e1aeb898c2b757fc73ba8dcdb6b932b944f"
+    },
+    {
+      "path": "wheel/sleeve-pose.json",
+      "sha256": "cb205bc410c8b6f9e3e843761a5d17944fffa125f4eb5e2c1bba66421ac5db43"
+    },
+    {
+      "path": "wheel-joint/joint-disc-dieline.svg",
+      "sha256": "36264154ce5f3455966c4a37c925e75faa0e2379a03760968e37bd9da50e98e8"
+    },
+    {
+      "path": "wheel-joint/joint-disc-artwork.svg",
+      "sha256": "780392676df81bb549830311a6744e39bad95208d7e699ed91bdaf7f55719922"
+    },
+    {
+      "path": "wheel-joint/joint-sleeve-dieline.svg",
+      "sha256": "1586780734649972b7cc9c9ba6a12cb08f055d18c85e664a887e00e638516f1b"
+    },
+    {
+      "path": "wheel-joint/joint-sleeve-artwork.svg",
+      "sha256": "a633e7ab6d1cf85bfbe3e6db5364c253a8664463c32d59030cf646e39e552ebc"
+    },
+    {
+      "path": "wheel-joint/sleeve-pose.json",
+      "sha256": "cd2e513a8d835aada9567b1409f0a1176093eff687df8dc169686d13de3953e3"
+    },
+    {
+      "path": "stamp/tray-dieline.svg",
+      "sha256": "6f4b22c0902b39fc0ee6fd1e38c889bea5a274bf56fa3530f055b9febfdda72a"
+    },
+    {
+      "path": "stamp/tray-artwork.svg",
+      "sha256": "fe1a5999aa75de35b7b2c3ec54b241f232bd913e8aed434e21d5a6e849e17875"
+    },
+    {
+      "path": "stamp/sleeve-dieline.svg",
+      "sha256": "efb940a82a5837dd8992b4daf2691b0d5c2e68151dd2119e31d78bd13c08c637"
+    },
+    {
+      "path": "stamp/sleeve-artwork.svg",
+      "sha256": "d1b64d9b6ac2a13b26f252e4f9ee83beb1ca349efdcd4ae64d211b65e3c204ac"
+    },
+    {
+      "path": "stamp/box-pose.json",
+      "sha256": "ff4a86b0900cbc8939cc19e42efa627012e7b03c38b031be0fed44161b35bcfb"
+    },
+    {
+      "path": "journal/sheet-dieline.svg",
+      "sha256": "25150be2c149e0474f9f8ae3a990cfab36061e90ac77120e039efa2148f96494"
+    },
+    {
+      "path": "journal/sheet-artwork.svg",
+      "sha256": "67cdd6a92983c53d52c74245b1cbf9cd06cb09007b2fcd424cbb627b9abacc7f"
+    },
+    {
+      "path": "journal/sheet-pose.json",
+      "sha256": "2687920a1b0553cbe6247eaab9c34790804c44101e076994f1308e839136bd6e"
+    },
+    {
+      "path": "journal/band-dieline.svg",
+      "sha256": "c8f219f45feec4f7eb72d11b93dbd413081d0a8d74a11fbffee443483c6096e0"
+    },
+    {
+      "path": "journal/band-artwork.svg",
+      "sha256": "ce037c6b2213928786726197091cf282ff9875df78c4f16b46aaab0f306cf258"
+    },
+    {
+      "path": "journal/band-pose.json",
+      "sha256": "3090d08255895dcb33c175696c48158a8f862f0a2b0907caa59188dd5e9a6b4d"
+    },
+    {
+      "path": "folio/folio-dieline.svg",
+      "sha256": "6bb1e3f18dcf3dec652a0273b19a141a583a1356f390c8f0d8195320ea36f8e4"
+    },
+    {
+      "path": "folio/folio-artwork.svg",
+      "sha256": "502a58548a3eb90a1e4081aa67876b3abcc07802b424c5d3ac0571a539707b0c"
+    },
+    {
+      "path": "folio/folio-pose.json",
+      "sha256": "78e14295af0f267aeca04d419628dc0da3d50ebcad8d31b09034c16ba8c24c8f"
+    },
+    {
+      "path": "block/band-dieline.svg",
+      "sha256": "e7bf34a4f3a7cc5c39754b0a322623924acb60f2396af21348e2b44f43a31287"
+    },
+    {
+      "path": "block/band-artwork.svg",
+      "sha256": "b3cfc4452e96357742d19f5691dd2e25548e3ed7d59e59b11239f712c91fe302"
+    },
+    {
+      "path": "block/band-pose.json",
+      "sha256": "2f951dcc51f48739f4587ec1c02056d2bf92884a93617594ddd79eb0667af811"
+    }
+  ],
+  "result": {
+    "ok": true,
+    "surfaces": [
+      {
+        "surface": "wheel-breath-disc",
+        "panels": [
+          "disc"
+        ],
+        "closest": {
+          "text_pt": 6.94,
+          "text_limit_pt": 4.0,
+          "contrast": 11.97,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 14.999999639999999
+      },
+      {
+        "surface": "wheel-breath-sleeve",
+        "panels": [
+          "back",
+          "front"
+        ],
+        "closest": {
+          "text_pt": 6.24,
+          "text_limit_pt": 4.0,
+          "contrast": 6.89,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 56.000056572999995
+      },
+      {
+        "surface": "wheel-joint-disc",
+        "panels": [
+          "disc"
+        ],
+        "closest": {
+          "text_pt": 6.94,
+          "text_limit_pt": 4.0,
+          "contrast": 11.33,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 14.999999639999999
+      },
+      {
+        "surface": "wheel-joint-sleeve",
+        "panels": [
+          "back",
+          "front"
+        ],
+        "closest": {
+          "text_pt": 6.24,
+          "text_limit_pt": 4.0,
+          "contrast": 6.89,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 56.000056572999995
+      },
+      {
+        "surface": "stamp-tray",
+        "panels": [
+          "base"
+        ],
+        "closest": {
+          "text_pt": 6.8,
+          "text_limit_pt": 4.0,
+          "contrast": 11.33,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 13.999998089999998
+      },
+      {
+        "surface": "stamp-sleeve",
+        "panels": [
+          "bot",
+          "side-r",
+          "top"
+        ],
+        "closest": {
+          "text_pt": 5.95,
+          "text_limit_pt": 4.0,
+          "contrast": 6.89,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 51.9999828295
+      },
+      {
+        "surface": "journal-sheet",
+        "panels": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "closest": {
+          "text_pt": 5.67,
+          "text_limit_pt": 4.0,
+          "contrast": 6.89,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 53.9999587115
+      },
+      {
+        "surface": "journal-band",
+        "panels": [
+          "back",
+          "front"
+        ],
+        "closest": {
+          "text_pt": 5.67,
+          "text_limit_pt": 4.0,
+          "contrast": 11.33,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 13.999998089999998
+      },
+      {
+        "surface": "folio",
+        "panels": [
+          "center",
+          "left",
+          "right"
+        ],
+        "closest": {
+          "text_pt": 5.67,
+          "text_limit_pt": 4.0,
+          "contrast": 6.89,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 60.000008337
+      },
+      {
+        "surface": "block-band",
+        "panels": [
+          "back",
+          "front",
+          "side-l",
+          "side-r"
+        ],
+        "closest": {
+          "text_pt": 6.24,
+          "text_limit_pt": 4.0,
+          "contrast": 6.89,
+          "contrast_limit": 4.5
+        },
+        "bleed_mm": 3.175,
+        "blanks": [],
+        "mark_width_mm": 60.000008337
+      }
+    ],
+    "findings": []
+  }
+}

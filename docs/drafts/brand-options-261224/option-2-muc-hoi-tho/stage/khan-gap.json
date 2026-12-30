@@ -1,0 +1,24 @@
+{
+  "size": [1800, 1350],
+  "table": "#f7f4ec",
+  "reach": 850,
+  "sun": -42,
+  "sun_high": 38,
+  "camera": {
+    "look": [18, -5, 24],
+    "turn": 16,
+    "tilt": 35,
+    "away": 1340,
+    "lens": 85,
+    "sharp": 16
+  },
+  "items": [
+    {
+      "maker": "stage/blanket.py",
+      "part": "both",
+      "strap_at": [225.0, -10.0],
+      "at": [-70.0, 0.0, 0.0],
+      "turn": 0
+    }
+  ]
+}

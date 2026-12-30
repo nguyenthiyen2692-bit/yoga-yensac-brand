@@ -1,0 +1,62 @@
+{
+ "floods": [
+  {
+   "panels": [
+    "side-l",
+    "front",
+    "side-r",
+    "back"
+   ],
+   "colour": "clay"
+  }
+ ],
+ "scenes": [],
+ "items": [
+  {
+   "panel": "front",
+   "kind": "mark",
+   "x": 8.0,
+   "y": 17.0,
+   "width": 14.0
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 26.0,
+   "y": 21.0,
+   "size_mm": 4.2,
+   "font": "display",
+   "colour": "ink",
+   "lines": [
+    "Sổ Dấu Nhịp Thở"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "front",
+   "kind": "text",
+   "x": 26.0,
+   "y": 31.0,
+   "size_mm": 2.0,
+   "font": "label",
+   "colour": "ink",
+   "lines": [
+    "ĐAI GIỮ SỔ GẤP SÁU TRANG"
+   ],
+   "align": "start"
+  },
+  {
+   "panel": "back",
+   "kind": "text",
+   "x": 35.5,
+   "y": 25.0,
+   "size_mm": 3.0,
+   "font": "text",
+   "colour": "ink",
+   "lines": [
+    "Mở nhẹ như xếp nếp giấy."
+   ],
+   "align": "middle"
+  }
+ ]
+}
